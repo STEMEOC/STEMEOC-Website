@@ -7,6 +7,7 @@ import {
   ArrowRight,
   CalendarBlank,
   FolderSimple,
+  Check,
   Globe,
   List,
   MagnifyingGlass,
@@ -79,9 +80,9 @@ type HeaderNavProps = {
   };
 };
 
-const LANGUAGES: { value: Locale; label: string; className?: string }[] = [
-  { value: "en", label: "English" },
-  { value: "km", label: "ខ្មែរ", className: "font-khmer" },
+const LANGUAGES: { value: Locale; label: string; flag: string; className?: string }[] = [
+  { value: "en", label: "English", flag: "/flags/gb.svg" },
+  { value: "km", label: "ភាសាខ្មែរ", flag: "/flags/kh.svg", className: "font-khmer" },
 ];
 
 /** Closes a popover on outside click or Escape. */
@@ -453,11 +454,14 @@ export function HeaderNav({ locale, links, labels }: HeaderNavProps) {
                 onClick={() => setLocale(lang.value)}
                 aria-pressed={locale === lang.value}
                 style={{ "--i": i } as React.CSSProperties}
-                className={`block w-full border-b border-white/40 px-4 py-2.5 text-left text-base text-white animate-item-in transition-[background-color,padding] duration-300 last:border-b-0 hover:bg-white/10 hover:pl-6 ${
-                  locale === lang.value ? "font-bold" : "font-light"
+                className={`flex w-full items-center gap-3 border-b border-l-4 border-b-white/40 px-4 py-2.5 text-left text-base text-white animate-item-in transition-[background-color,padding] duration-300 last:border-b-0 hover:bg-white/10 hover:pl-6 ${
+                  locale === lang.value ? "border-l-white bg-white/15 font-bold" : "border-l-transparent font-normal"
                 } ${lang.className ?? ""}`}
               >
-                {lang.label}
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={lang.flag} alt="" width={24} height={16} className="h-4 w-6 shrink-0 object-cover ring-1 ring-white/30" />
+                <span className="flex-1">{lang.label}</span>
+                {locale === lang.value && <Check size={16} weight="bold" aria-hidden />}
               </button>
             ))}
           </Panel>

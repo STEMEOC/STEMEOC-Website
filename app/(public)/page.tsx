@@ -1,9 +1,11 @@
+import { existsSync } from "node:fs";
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowRight, Quotes } from "@phosphor-icons/react/dist/ssr";
 import { getPrograms, getPublishedForms, getSiteStats, getTeamMembers } from "@/lib/content";
 import { getDictionary } from "@/lib/i18n";
 import { PARTNERS } from "@/lib/brand";
+import { allSponsors } from "@/lib/program-pages";
 import { Reveal } from "@/components/motion/Reveal";
 import { StatCounter } from "@/components/motion/StatCounter";
 import { PageTransition } from "@/components/motion/PageTransition";
@@ -27,6 +29,9 @@ export default async function HomePage() {
   ]);
   const t = dict.home.landing;
   const featured = team[0];
+  // original-background "-original" sibling, if there is one
+  const origPhoto = featured?.photoUrl?.replace(/\.(\w+)$/, "-original.$1");
+  const featuredPhoto = origPhoto && existsSync(`public${origPhoto}`) ? origPhoto : featured?.photoUrl;
 
   return (
     <PageTransition>
@@ -43,7 +48,7 @@ export default async function HomePage() {
           sizes="100vw"
         />
         {/* Scrim so the white text reads over the photo */}
-        <div className="absolute inset-0 bg-[linear-gradient(to_right,rgb(5_19_59/0.75),rgb(5_19_59/0.35)_45%,rgb(5_19_59/0.1))]" />
+        <div className="absolute inset-0 bg-[linear-gradient(to_right,rgb(5_19_59/0.88),rgb(5_19_59/0.65)_50%,rgb(5_19_59/0.45))]" />
         <div className="container-site relative grid min-h-svh items-center gap-10 pb-32 pt-[calc(var(--header-h)+3rem)] md:pb-36 lg:grid-cols-[1.35fr_1fr]">
           <Reveal>
             <h1 className="max-w-3xl font-display text-3xl font-bold uppercase leading-tight md:text-5xl xl:text-6xl">
@@ -52,7 +57,7 @@ export default async function HomePage() {
             <p className="mt-5 max-w-2xl text-base font-medium leading-relaxed md:text-lg md:text-justify">{t.heroBody}</p>
             <Magnetic className="mt-8" strength={0.25}>
               <Link
-                href="/apply"
+                href="/get-involved"
                 className="inline-flex h-12 items-center rounded-full bg-blue px-8 font-display text-lg font-bold press hover:-translate-y-0.5 hover:bg-blue-deep md:text-xl"
               >
                 {t.getInvolved}
@@ -80,22 +85,13 @@ export default async function HomePage() {
               id: "story",
               label: t.tabs.story,
               content: (
-                <section className="relative grid min-h-[36rem] bg-navy text-white [--gutter:clamp(1.25rem,13vw_-_3.1rem,12.5rem)] lg:min-h-[min(48vw,52rem)] lg:grid-cols-2">
-                  <Image
-                    src="/uploads/STEM-Group.jpg"
-                    alt={t.storyTitleLine1 + " " + t.storyTitleLine2}
-                    fill
-                    className="object-cover object-bottom"
-                    sizes="100vw"
-                  />
-                  {/* scrim */}
-                  <div className="absolute inset-0 bg-[linear-gradient(to_left,rgb(5_19_59/0.85),rgb(5_19_59/0.55)_55%,rgb(5_19_59/0.2))]" />
-                  <Reveal className="relative self-center px-(--gutter) py-16 lg:col-start-2 lg:py-24 lg:pl-16 xl:pl-24">
+                <section className="flex min-h-[min(48vw,52rem)] flex-col items-center justify-center bg-navy px-(--gutter) py-20 text-center text-white [--gutter:clamp(1.25rem,13vw_-_3.1rem,12.5rem)]">
+                  <Reveal className="max-w-4xl">
                     <h2 className="font-display text-3xl font-bold md:text-5xl">
                       {t.storyTitleLine1}{" "}
                       <span className="inline-block bg-blue px-2">{t.storyTitleLine2}</span>
                     </h2>
-                    <p className="mt-8 text-base leading-relaxed md:text-xl md:text-justify">{t.storyBody}</p>
+                    <p className="mt-8 text-base leading-relaxed md:text-2xl">{t.storyBody}</p>
                   </Reveal>
                 </section>
               ),
@@ -175,52 +171,53 @@ export default async function HomePage() {
       )}
 
       {/* Current opportunities */}
-      {forms.length > 0 && (
-        <section className="container-site pb-[clamp(4rem,8vw,9rem)]">
-          <Reveal className="flex flex-col gap-6 md:flex-row md:items-start md:justify-between">
-            <div className="max-w-2xl">
-              <h2 className="font-display text-3xl font-bold md:text-5xl">{t.opportunitiesTitle}</h2>
-              <p className="mt-4 text-base md:text-lg md:text-justify">{t.opportunitiesBody}</p>
-            </div>
-            <Link
-              href="/apply"
-              className="group inline-flex w-fit shrink-0 items-center gap-4 rounded-full bg-navy px-7 py-3 font-display text-base font-bold text-white press hover:-translate-y-0.5 md:text-lg"
-            >
-              {t.exploreOpportunities}
-              <ArrowRight size={20} weight="bold" className="transition-transform duration-300 group-hover:translate-x-1" />
-            </Link>
-          </Reveal>
-          <ul className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {forms.slice(0, 3).map((form, i) => (
-              <li key={form.id}>
-                <Reveal scroll={(i % 3) * 0.1} className="h-full">
-                  <Link
-                    href={`/apply/${form.slug}`}
-                    className="group flex h-full min-h-56 flex-col rounded-[1.5rem] border border-navy/15 bg-white p-7 transition-colors duration-300 hover:border-navy hover:bg-navy hover:text-white md:p-8"
-                  >
-                    <span className="flex items-center justify-between">
-                      <span className="flex items-center gap-2 rounded-full bg-red/10 px-3 py-1 text-xs font-semibold text-red transition-colors duration-300 group-hover:bg-white/10 group-hover:text-white">
-                        <span aria-hidden className="size-1.5 rounded-full bg-current" />
-                        {t.opportunityTag}
-                      </span>
-                      <span className="flex size-10 items-center justify-center rounded-full border border-current transition-transform duration-300 group-hover:-rotate-45">
-                        <ArrowRight size={18} weight="bold" />
-                      </span>
+      <section className="container-site pb-[clamp(4rem,8vw,9rem)]">
+        <Reveal className="flex flex-col gap-6 md:flex-row md:items-start md:justify-between">
+          <div className="max-w-2xl">
+            <h2 className="font-display text-3xl font-bold md:text-5xl">{t.opportunitiesTitle}</h2>
+            <p className="mt-4 text-base md:text-lg md:text-justify">{t.opportunitiesBody}</p>
+          </div>
+          <Link
+            href="/get-involved#opportunities"
+            className="group inline-flex w-fit shrink-0 items-center gap-4 rounded-full bg-navy px-7 py-3 font-display text-base font-bold text-white press hover:-translate-y-0.5 md:text-lg"
+          >
+            {t.exploreOpportunities}
+            <ArrowRight size={20} weight="bold" className="transition-transform duration-300 group-hover:translate-x-1" />
+          </Link>
+        </Reveal>
+        {forms.length === 0 && (
+          <p className="mt-10 rounded-[1.5rem] border border-navy/15 p-8 text-center text-navy/60">{t.opportunitiesEmpty}</p>
+        )}
+        <ul className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+          {forms.slice(0, 3).map((form, i) => (
+            <li key={form.id}>
+              <Reveal scroll={(i % 3) * 0.1} className="h-full">
+                <Link
+                  href={`/apply/${form.slug}`}
+                  className="group flex h-full min-h-56 flex-col rounded-[1.5rem] border border-navy/15 bg-white p-7 transition-colors duration-300 hover:border-navy hover:bg-navy hover:text-white md:p-8"
+                >
+                  <span className="flex items-center justify-between">
+                    <span className="flex items-center gap-2 rounded-full bg-red/10 px-3 py-1 text-xs font-semibold text-red transition-colors duration-300 group-hover:bg-white/10 group-hover:text-white">
+                      <span aria-hidden className="size-1.5 rounded-full bg-current" />
+                      {t.opportunityTag}
                     </span>
-                    <span className="mt-6 font-body text-xl font-bold leading-snug md:text-2xl">{form.title}</span>
-                    {form.description && (
-                      <span className="mt-3 line-clamp-2 text-sm leading-relaxed opacity-70">{form.description}</span>
-                    )}
-                    <span className="mt-auto pt-6 text-sm font-bold underline-offset-4 group-hover:underline">
-                      {dict.common.applyNow}
+                    <span className="flex size-10 items-center justify-center rounded-full border border-current transition-transform duration-300 group-hover:-rotate-45">
+                      <ArrowRight size={18} weight="bold" />
                     </span>
-                  </Link>
-                </Reveal>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
+                  </span>
+                  <span className="mt-6 font-body text-xl font-bold leading-snug md:text-2xl">{form.title}</span>
+                  {form.description && (
+                    <span className="mt-3 line-clamp-2 text-sm leading-relaxed opacity-70">{form.description}</span>
+                  )}
+                  <span className="mt-auto pt-6 text-sm font-bold underline-offset-4 group-hover:underline">
+                    {dict.common.applyNow}
+                  </span>
+                </Link>
+              </Reveal>
+            </li>
+          ))}
+        </ul>
+      </section>
 
       {/* Featured team member */}
       {featured && (
@@ -237,9 +234,9 @@ export default async function HomePage() {
               <div className="relative">
                 <div aria-hidden className="absolute inset-0 translate-x-4 translate-y-4 rounded-b-[1.5rem] rounded-t-full border-2 border-white/25 md:translate-x-5 md:translate-y-5" />
                 <div className="relative aspect-[4/5] overflow-hidden rounded-b-[1.5rem] rounded-t-full bg-placeholder">
-                  {featured.photoUrl && (
+                  {featuredPhoto && (
                     <Image
-                      src={featured.photoUrl}
+                      src={featuredPhoto}
                       alt={featured.name}
                       fill
                       className="object-cover object-top"
@@ -256,10 +253,13 @@ export default async function HomePage() {
               </span>
             </Reveal>
             <Reveal delay={0.12}>
-              <h2 className="font-display text-4xl font-bold leading-[1.05] md:text-5xl">{featured.name}</h2>
-              <p className="mt-3 text-lg font-medium text-orange md:text-xl">{featured.role}</p>
-              <span aria-hidden className="mt-8 block h-0.5 w-16 bg-white/30" />
-              <p className="mt-8 text-base leading-relaxed text-white/85 md:text-lg">{featured.bio}</p>
+              <h2 className="font-display text-3xl font-bold leading-[1.1] md:text-4xl">{t.directorTitle}</h2>
+              <span aria-hidden className="mt-6 block h-0.5 w-16 bg-white/30" />
+              {t.directorMessage.map((para) => (
+                <p key={para.slice(0, 24)} className="mt-5 text-base leading-relaxed text-white/85 md:text-lg">{para}</p>
+              ))}
+              <p className="mt-8 font-display text-xl font-bold md:text-2xl">{featured.name}</p>
+              <p className="mt-1 text-base font-medium text-orange md:text-lg">{featured.role}</p>
             </Reveal>
           </div>
         </section>
@@ -269,7 +269,7 @@ export default async function HomePage() {
       <section className="container-site pt-[clamp(4rem,8vw,9rem)]">
         <h2 className="text-center font-body text-xl font-semibold text-[#6a6a6a] md:text-2xl">{t.partnersTitle}</h2>
         <div className="mt-10">
-          <PartnerLogos partners={PARTNERS} />
+          <PartnerLogos partners={allSponsors(PARTNERS)} />
         </div>
       </section>
 

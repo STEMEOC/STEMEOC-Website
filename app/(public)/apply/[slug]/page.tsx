@@ -40,7 +40,7 @@ export default async function ApplyFormPage({ params }: PageProps<"/apply/[slug]
                   This form is no longer accepting responses. If you think this is a mistake, please contact us.
                 </p>
                 <div className="mt-8 flex flex-wrap justify-center gap-3">
-                  <Link href="/apply" className="rounded-full bg-navy px-6 py-3 text-sm font-bold text-white hover:bg-blue-deep">
+                  <Link href="/get-involved#opportunities" className="rounded-full bg-navy px-6 py-3 text-sm font-bold text-white hover:bg-blue-deep">
                     See open applications
                   </Link>
                   <Link href="/contact" className="rounded-full px-6 py-3 text-sm font-bold text-navy ring-1 ring-navy/15 hover:ring-navy/40">

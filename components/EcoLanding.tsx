@@ -24,25 +24,25 @@ const STATS_DATA = [
 const ECO_PROJECTS = [
   {
     id: "eco-hero-cleanup",
-    title: "Eco Hero Clean Up",
+    title: "Eco-Hero Clean-up Day 2024",
     description:
-      "A nationwide environmental cleanup movement engaging students and local communities in plastic waste collection, recycling, and sustainable living.",
-    image: "/uploads/eco-hero-booth.jpg",
+      "Students, volunteers, local authorities and the Ministry of Environment cleaned public spaces as part of the national \"Clean Cambodia, Khmer Can Do It\" campaign.",
+    image: "/uploads/events/cleanup-2024/01.jpg",
     href: "/projects/eco-stem/cleanup-day-2024",
   },
   {
     id: "wcs",
-    title: "WCS",
+    title: "Wildlife Conservation Society (WCS)",
     description:
       "Educational wildlife exploration trip to Keo Seima Wildlife Sanctuary in Mondulkiri, studying biodiversity protection and forest conservation.",
     image: "/uploads/6057366070777463922.jpg",
-    href: "/projects/eco-stem/green-festival-2024",
+    href: "/projects/eco-stem/wcs-keo-seima-2025",
   },
   {
     id: "plastic-odyssey-2019",
-    title: "Plastic Odyssey Tour 2019",
+    title: "Plastic Odyssey Educational Visit 2024",
     description:
-      "Eco Heroes students took an eye-opening exploration tour discovering ocean pollution solutions and clean technology aboard the Plastic Odyssey ship.",
+      "Eco Heroes students boarded the Plastic Odyssey during its stopover in Phnom Penh to learn about plastic pollution and recycling technologies.",
     image: "/uploads/events/plastic-odyssey-2019/01.jpg",
     href: "/projects/eco-stem/plastic-odyssey-2019",
   },
@@ -101,7 +101,7 @@ export function EcoLanding({
             <div className="lg:col-span-7">
               <Reveal>
                 <h1 className="font-display text-4xl font-extrabold uppercase tracking-tight text-navy sm:text-5xl md:text-6xl lg:text-7xl">
-                  ECO STEM
+                  {page.heroTitle}
                 </h1>
                 <p className="mt-5 max-w-xl text-sm leading-relaxed text-navy/75 sm:text-base md:text-lg">
                   {page.summary ||
@@ -203,7 +203,7 @@ export function EcoLanding({
                     <h2 className="mt-2 font-display text-3xl font-bold tracking-tight text-navy sm:text-4xl md:text-5xl">
                       {page.whatIsTitle || "What is Eco-STEM?"}
                     </h2>
-                    <p className="mt-5 text-sm leading-relaxed text-navy/75 sm:text-base md:text-lg">
+                    <p className="mt-5 whitespace-pre-line text-sm leading-relaxed text-navy/75 sm:text-base md:text-lg">
                       {page.whatIs ||
                         "Environmental stewardship is one of STEMEOC's core values. Through Eco-STEM (formerly Eco Heroes), students take what they learn in science and engineering out into their communities: clean-up days, plastic-awareness tours, and green-innovation projects at the STEM Festival. The 18th Annual Cambodia STEM Festival alone avoided more than 10,000 single-use plastic items."}
                     </p>
@@ -232,12 +232,12 @@ export function EcoLanding({
                 {/* Right Column: Video Box with Offset Green Accent Block */}
                 <div className="lg:col-span-5">
                   <Reveal delay={0.15}>
-                    <div className="relative mx-auto max-w-lg lg:max-w-none">
+                    <div className="relative mx-auto max-w-md lg:mr-0">
                       {/* Green Offset Backing Plate */}
                       <div className="absolute -bottom-3 -right-3 size-full rounded-[2rem] bg-green" />
 
                       {/* Video Container */}
-                      <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[2rem] border border-navy/10 bg-slate-200 shadow-lg sm:aspect-[16/11]">
+                      <div className="relative w-full overflow-hidden rounded-[2rem] border border-navy/10 bg-navy shadow-lg">
                         <YouTubePlayer
                           videoId="OIc-Fbpvo8I"
                           title="Eco-STEM & Green Innovation at STEM Festival"

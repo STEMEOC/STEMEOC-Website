@@ -78,6 +78,9 @@ export const km: Dictionary = {
       exploreOpportunities: "មើលឱកាសបន្ថែម",
       opportunityTag: "ព្រឹត្តិការណ៍",
       partnersTitle: "ដៃគូ និងអ្នកឧបត្ថម្ភរបស់យើង",
+      opportunitiesEmpty: en.home.landing.opportunitiesEmpty,
+      directorTitle: en.home.landing.directorTitle,
+      directorMessage: en.home.landing.directorMessage,
     },
     hero: {
       titleLine1: "កំពុងបង្កើត",
@@ -178,6 +181,7 @@ export const km: Dictionary = {
     story: {
       title: "រឿងរ៉ាវរបស់យើង",
       body: "អង្គការក្រៅរដ្ឋាភិបាលដែលបានចុះបញ្ជីក្នុងស្រុក កំពុងកសាងសហគមន៍ STEM ដ៏រស់រវើកនៅកម្ពុជា តាមរយៈពិព័រណ៍ ការប្រកួត និងថ្នាក់រៀននីមួយៗ។",
+      more: en.about.story.more,
     },
     timeline: [
       {
@@ -300,6 +304,7 @@ export const km: Dictionary = {
     latest: "ថ្មីៗ",
     badge: "ព័ត៌មាន",
     whatsNew: "មានអ្វីថ្មី?",
+    intro: en.news.intro,
     feature: "ពិសេស",
     latestNews: "ព័ត៌មានថ្មីៗ",
     previous: "ទំព័រមុន",
@@ -403,6 +408,7 @@ export const km: Dictionary = {
     preRegister: "ចុះឈ្មោះមុន",
     register: "ចុះឈ្មោះ",
     volunteer: "ស្ម័គ្រចិត្ត",
+    seeMore: "មើលបន្ថែម",
     moreProjects: "គម្រោងផ្សេងទៀត",
     aboutProgram: "អំពីកម្មវិធី",
     events: "ព្រឹត្តិការណ៍",
@@ -460,15 +466,11 @@ export const km: Dictionary = {
       badge: "ចូលរួម",
       title: "ការគាំទ្ររបស់អ្នកពិតជាមានតម្លៃ",
       body: "ចូលរួមជាមួយយើងក្នុងការផ្តល់អំណាចដល់អ្នកបង្កើតថ្មីជំនាន់ក្រោយរបស់កម្ពុជា ដោយជួយពួកគេបញ្ចេញសក្តានុពលពេញលេញ",
+      body2: en.getInvolvedPage.hero.body2,
     },
     whyWorkWithUs: {
       title: "ហេតុអ្វីត្រូវធ្វើការជាមួយយើង?",
-      points: [
-        "រួមចំណែកលើកកម្ពស់ការអប់រំ STEM នៅកម្ពុជា",
-        "ផ្តល់ឱកាសបង្កើតបណ្តាញទំនាក់ទំនងសម្រាប់យុវជន",
-        "ពង្រឹងគោលដៅ និងចក្ខុវិស័យរបស់ស្ថាប័នអ្នក តាមរយៈគំនិតផ្តួចផ្តើម STEM",
-        "កសាងទំនុកចិត្តសហគមន៍ និងពង្រឹងកេរ្តិ៍ឈ្មោះម៉ាកសញ្ញា",
-      ],
+      points: en.getInvolvedPage.whyWorkWithUs.points,
     },
     supportMatters: {
       title: "ការគាំទ្ររបស់អ្នកពិតជាមានតម្លៃ",
@@ -498,5 +500,7 @@ export const km: Dictionary = {
       },
     },
     partnersTitle: "ដៃគូ និងអ្នកឧបត្ថម្ភរបស់យើង",
+    opportunitiesTitle: "ឱកាសបច្ចុប្បន្ន",
+    opportunitiesBody: en.getInvolvedPage.opportunitiesBody,
   },
 };

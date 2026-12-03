@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import {
+  ArrowRight,
   Atom,
   Confetti,
   Leaf,
@@ -174,16 +175,11 @@ export default async function ProjectsPage() {
                     className={`mt-6 flex flex-wrap gap-3 ${flip ? "md:flex-row-reverse" : ""}`}
                   >
                     <Link
-                      href="/apply"
-                      className="inline-flex h-10 items-center rounded-full border border-navy/15 bg-white px-6 text-sm font-bold text-navy press hover:-translate-y-0.5 hover:border-navy"
-                    >
-                      {t.volunteer}
-                    </Link>
-                    <Link
                       href={href}
-                      className="inline-flex h-10 items-center rounded-full bg-navy px-6 text-sm font-bold text-white press hover:-translate-y-0.5 hover:bg-blue"
+                      className="group inline-flex h-10 items-center gap-2 rounded-full bg-navy px-6 text-sm font-bold text-white press hover:-translate-y-0.5 hover:bg-blue"
                     >
-                      {t.register}
+                      {t.seeMore}
+                      <ArrowRight size={16} weight="bold" className="transition-transform duration-300 group-hover:translate-x-1" />
                     </Link>
                   </div>
                 </StaggerItem>

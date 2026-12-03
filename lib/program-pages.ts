@@ -123,7 +123,7 @@ export const PROGRAM_PAGES: Record<string, ProgramPage> = {
   "cambodia-robotics-olympiad": {
     heroTitle: "Cambodia Robotics Olympiad",
     summary:
-      "The Cambodian Robotics Olympiad, proudly organized by STEMEOC, is a prestigious national competition that inspires students to push the boundaries of creativity and innovation in robotics.",
+      "Organised by STEMEOC, the Cambodia Robotics Olympiad is a national competition that challenges students to develop their creativity, problem-solving skills and technical knowledge in robotics. As part of the World Robot Olympiad (WRO), the competition provides qualifying teams with the opportunity to represent Cambodia on the international stage, competing alongside students from around the world at the WRO International Final, hosted in a different country each year.",
     whatIsTitle: "What is CRO?",
     whatIs:
       "The Cambodian Robotics Olympiad, proudly organized by STEMEOC, is a prestigious national competition that inspires students to push the boundaries of creativity and innovation in robotics. Participants are challenged to design, build, and program robots to solve real-world problems, offering them a unique platform to showcase their talents and skills. This exciting event features five diverse categories: RoboMission, Future Innovators, Future Engineers, Robot Sumo, and Robot Tug of War, ensuring a variety of challenges that cater to different interests and skill levels.",
@@ -217,6 +217,15 @@ export const PROGRAM_PAGES: Record<string, ProgramPage> = {
       { src: "/uploads/Announcement-scaled.png", alt: "Cambodia Robotics Olympiad 2025 poster: The Future of Robots", contain: true },
       { src: "/uploads/Workshop-1-scaled.png", alt: "CRO 2025 virtual robotics workshop: Introduction to WRO games", contain: true },
       { src: "/uploads/photo_6160988771046853618_y.jpg", alt: "Team Cambodia with the national flag at the World Robot Olympiad" },
+      { src: "/uploads/events/cro-2026/stage-1.jpg", alt: "Winners on stage at the Cambodia Robotics Olympiad 2026" },
+      { src: "/uploads/events/cro-2026/stage-2.jpg", alt: "Award ceremony at the Cambodia Robotics Olympiad 2026" },
+      { src: "/uploads/events/cro-2026/stage-3.jpg", alt: "Award winners at the Cambodia Robotics Olympiad 2026" },
+      { src: "/uploads/events/cro-2025/venue-fields.jpg", alt: "Competition fields at the Cambodia Robotics Olympiad 2025" },
+      { src: "/uploads/events/cro-2025/01.jpg", alt: "Award winners at the Cambodia Robotics Olympiad 2025" },
+      { src: "/uploads/events/cro-2025/03.jpg", alt: "Award winners at the Cambodia Robotics Olympiad 2025" },
+      { src: "/uploads/events/cro-2024/01.jpg", alt: "Participants at the Cambodia Robotics Olympiad 2024" },
+      { src: "/uploads/events/cro-2023/01.jpg", alt: "Students at WRO Cambodia 2023" },
+      { src: "/uploads/events/cro-2023/roboat-team.jpg", alt: "Team Ro-Boat before WRO 2023 in Panama" },
     ],
     events: [
       {
@@ -225,7 +234,7 @@ export const PROGRAM_PAGES: Record<string, ProgramPage> = {
         // sponsors (shared drive)
         sponsors: [
           { tier: "Venue Sponsor", items: [{ name: "AEON Mall", logo: "/uploads/partners/AEON-Mall.jpg" }] },
-          { tier: "Partners", items: [{ name: "Paragon International School", logo: "/uploads/partners/home/paragon.webp" }, { name: "WESTEAM", logo: "/uploads/partners/sponsors/westeam.webp" }, { name: "AI Farm", logo: "/uploads/partners/sponsors/ai-farm.webp" }, { name: "Bright Consultant Education & Travel", logo: "/uploads/partners/sponsors/bright.webp" }] },
+          { tier: "Partners", items: [{ name: "Paragon International School", logo: "/uploads/partners/home/paragon.webp" }, { name: "WESTEAM", logo: "/uploads/partners/sponsors/westeam.webp" }, { name: "AI Farm", logo: "/uploads/partners/sponsors/ai-farm.webp" }, { name: "Bright Consultant Education & Travel", logo: "/uploads/partners/sponsors/bright.webp" }, { name: "Robot Young", logo: "/uploads/partners/sponsors/robot-young.webp" }] },
         ],
         year: "2026",
         video: "whgAwFyZ8js",
@@ -233,7 +242,7 @@ export const PROGRAM_PAGES: Record<string, ProgramPage> = {
         title: "Cambodia Robotics Olympiad 2026",
         venue: "AEON Mall Mean Chey, AEON Hall (1st floor)",
         summary:
-          "Road to WRO 2026: the national round for the 2026 season, themed \"Robots Meet Culture\". Winners represent Cambodia at the World Robot Olympiad 2026.",
+          "Road to WRO 2026: the national round for the 2026 season, themed \"Robots Meet Culture\". Winners represent Cambodia at the World Robot Olympiad 2026 in Puerto Rico.",
         body: [
           "The 2026 World Robot Olympiad season asks teams how robots can help shape, protect and grow art and culture. At CRO 2026, Cambodian students put that theme to work across the national CRO categories and the international WRO categories.",
           "The competition ran from 8:00 AM to 2:00 PM at AEON Hall on the first floor of AEON Mall Mean Chey, with free entry for teachers, parents, students and the public.",
@@ -274,7 +283,7 @@ export const PROGRAM_PAGES: Record<string, ProgramPage> = {
         showCategories: true,
         winners: {
           intro:
-            "The top three teams in every category and division at CRO 2026. The WRO-category winners go on to represent Cambodia at the World Robot Olympiad 2026.",
+            "The top three teams in every category and division at CRO 2026. The WRO-category winners go on to represent Cambodia at the World Robot Olympiad 2026 in Puerto Rico.",
           // The award-ceremony photos from the same Facebook post, one per winning team on stage.
           photos: Array.from({ length: 31 }, (_, i) => ({
             src: `/uploads/events/cro-2026/${String(i + 1).padStart(2, "0")}.jpg`,
@@ -393,6 +402,10 @@ export const PROGRAM_PAGES: Record<string, ProgramPage> = {
       },
       {
         slug: "2025",
+        // sponsors (sponsor sheet)
+        sponsors: [
+          { tier: "Partners", items: [{ name: "MYTEB", logo: "/uploads/partners/sponsors/myteb.webp" }, { name: "AI Farm", logo: "/uploads/partners/sponsors/ai-farm.webp" }, { name: "SnoopEdu", logo: "/uploads/partners/sponsors/snoopedu.webp" }] },
+        ],
         year: "2025",
         video: "wSe7v2gOx8k",
         date: "6 September 2025",
@@ -488,6 +501,12 @@ export const PROGRAM_PAGES: Record<string, ProgramPage> = {
       },
       {
         slug: "2024",
+        // sponsors (sponsor sheet)
+        sponsors: [
+          { tier: "Gold Sponsor", items: [{ name: "Smart Axiata", logo: "/uploads/partners/sponsors/smart.webp" }] },
+          { tier: "Venue Sponsor", items: [{ name: "AEON Mall Mean Chey", logo: "/uploads/partners/AEON-Mall.jpg" }] },
+          { tier: "Partners", items: [{ name: "KILAT Events", logo: "/uploads/partners/sponsors/kilat.webp" }, { name: "Talik", logo: "/uploads/partners/sponsors/talik.webp" }, { name: "Tribal", logo: "/uploads/partners/sponsors/tribal.webp" }, { name: "MYTEB", logo: "/uploads/partners/sponsors/myteb.webp" }, { name: "V-Media", logo: "/uploads/partners/sponsors/v-media.webp" }, { name: "E-Penh", logo: "/uploads/partners/sponsors/e-penh.webp" }, { name: "Paragon Education", logo: "/uploads/partners/home/paragon.webp" }, { name: "AI Farm", logo: "/uploads/partners/sponsors/ai-farm.webp" }, { name: "SnoopEdu", logo: "/uploads/partners/sponsors/snoopedu.webp" }] },
+        ],
         hero: "/uploads/events/cro-2024/hero.webp",
         year: "2024",
         video: "Ouj-iHiXBrQ",
@@ -618,11 +637,11 @@ export const PROGRAM_PAGES: Record<string, ProgramPage> = {
   "annual-stem-festivals": {
     heroTitle: "Annual Cambodia STEM Festival",
     summary:
-      "The largest student exhibition of science, technology, engineering and mathematics in Cambodia. Every year thousands of students, families and schools come together for projects, performances, competitions and hands-on workshops.",
-    whatIsTitle: "What is the STEM Festival?",
+      "Cambodia’s largest student exhibition of science, technology, engineering and mathematics (STEM). Each year, the festival brings together thousands of students, families and schools to showcase student-led projects, participate in competitions and engage in interactive workshops and educational activities.",
+    whatIsTitle: "What is the Cambodia STEM Festival?",
     whatIs:
-      "The Annual Cambodia STEM Festival is a national event that showcases innovative student projects, interactive exhibits and workshops, inspiring young people to explore how science, technology, engineering and math can shape Cambodia's future. Each edition has its own theme, from green innovation to patterns and programming, with a STEM project exhibition, STEM performances, an art contest, robotics and ECO-STEM zones, a STEAM career fair and a kids zone. Entry is free and open to everyone.",
-    overviewImage: "/uploads/STEMFest2026-49.jpg",
+      "The Annual Cambodia STEM Festival is a national platform for celebrating student innovation, encouraging scientific exploration and promoting greater engagement with STEM education. The festival brings together students, educators, industry professionals and the wider community to explore the possibilities of science and technology.\n\nCentred on a different theme each year, the festival offers a diverse range of activities, including student project exhibitions, STEM performances, art competitions, interactive workshops, dedicated Robotics and ECO-STEM Zones, a STEAM Career Fair and a Children’s Corner.\n\nFree to attend and open to everyone, the festival reflects our commitment to making STEM education accessible and engaging for all.",
+    overviewImage: "/uploads/events/festival-2025/04.jpg",
     stats: [
       { value: "13,270", label: "Visitors in 2026" },
       { value: "200+", label: "Student projects" },
@@ -630,8 +649,8 @@ export const PROGRAM_PAGES: Record<string, ProgramPage> = {
     ],
     sections: [
       {
-        title: "Key Programs",
-        intro: "Every festival brings students, schools and families together through exhibits, performances, contests and hands-on games.",
+        title: "Key Programmes and Activities",
+        intro: "Each festival offers a diverse range of educational and interactive activities designed to engage students, schools and the wider community in STEM exploration and learning.",
         categories: [
           {
             name: "STEM Project Exhibition",
@@ -670,6 +689,16 @@ export const PROGRAM_PAGES: Record<string, ProgramPage> = {
       { src: "/uploads/download-11.jpg", alt: "Primary School Art Contest poster for CamSTEMFest 2026", contain: true },
       { src: "/uploads/download-12.jpg", alt: "Call for sponsors and partners of CamSTEMFest 2026", contain: true },
       { src: "/uploads/ACSF-Logo-4.png", alt: "Logo of the 18th Annual Cambodia STEM Festival", contain: true },
+      { src: "/uploads/events/festival-2026/01.jpg", alt: "Opening of the Cambodia STEM Festival 2026: Patterns and Programming" },
+      { src: "/uploads/events/festival-2026/02.jpg", alt: "Students at the art contest wall, Cambodia STEM Festival 2026" },
+      { src: "/uploads/events/festival-2026/03.jpg", alt: "Speech at the Cambodia STEM Festival 2026" },
+      { src: "/uploads/events/festival-2025/01.jpg", alt: "Opening ceremony of the Cambodia STEM Festival 2025: Designing Sustainable Cities" },
+      { src: "/uploads/events/festival-2025/04.jpg", alt: "Guests visiting a student model city at the Cambodia STEM Festival 2025" },
+      { src: "/uploads/events/festival-2025/05.jpg", alt: "Students in the audience at the Cambodia STEM Festival 2025" },
+      { src: "/uploads/events/festival-2025/06.jpg", alt: "Crowds at the project exhibition, Cambodia STEM Festival 2025" },
+      { src: "/uploads/events/festival-2025/07.jpg", alt: "Visitors at a student project, Cambodia STEM Festival 2025" },
+      { src: "/uploads/events/festival-2025/08.jpg", alt: "Guests talking with students, Cambodia STEM Festival 2025" },
+      { src: "/uploads/events/festival-2024/01.jpg", alt: "Students at the Cambodia STEM Festival 2024" },
     ],
     events: [
       {
@@ -680,7 +709,7 @@ export const PROGRAM_PAGES: Record<string, ProgramPage> = {
           { tier: "Supported by", items: [{ name: "Ministry of Education, Youth and Sport", logo: "/uploads/partners/home/moeys.webp" }, { name: "Ministry of Environment", logo: "/uploads/partners/home/moe.webp" }, { name: "Ministry of Industry, Science, Technology & Innovation", logo: "/uploads/partners/home/misti.webp" }, { name: "Phnom Penh Teacher Education College", logo: "/uploads/partners/PTC.png" }] },
           { tier: "Platinum Sponsor", items: [{ name: "Thanks Carbon", logo: "/uploads/partners/sponsors/thanks-carbon.webp" }] },
           { tier: "Silver Sponsor", items: [{ name: "Green Carbon", logo: "/uploads/partners/sponsors/green-carbon.webp" }] },
-          { tier: "Partners", items: [{ name: "Paragon International University", logo: "/uploads/partners/sponsors/paragon-iu.webp" }, { name: "American University of Phnom Penh", logo: "/uploads/partners/home/aupp.webp" }, { name: "MYTEB", logo: "/uploads/partners/sponsors/myteb.webp" }, { name: "Tunsai", logo: "/uploads/partners/sponsors/tunsai.webp" }, { name: "WESTEAM", logo: "/uploads/partners/sponsors/westeam.webp" }, { name: "Sisters of Code", logo: "/uploads/partners/sponsors/sisters-of-code.webp" }, { name: "SIPAR", logo: "/uploads/partners/sponsors/sipar.webp" }, { name: "Mind Books", logo: "/uploads/partners/sponsors/mind-books.webp" }, { name: "Bright Consultant Education & Travel", logo: "/uploads/partners/sponsors/bright.webp" }] },
+          { tier: "Partners", items: [{ name: "Paragon International University", logo: "/uploads/partners/sponsors/paragon-iu.webp" }, { name: "American University of Phnom Penh", logo: "/uploads/partners/home/aupp.webp" }, { name: "MYTEB", logo: "/uploads/partners/sponsors/myteb.webp" }, { name: "Tunsai", logo: "/uploads/partners/sponsors/tunsai.webp" }, { name: "WESTEAM", logo: "/uploads/partners/sponsors/westeam.webp" }, { name: "Sisters of Code", logo: "/uploads/partners/sponsors/sisters-of-code.webp" }, { name: "SIPAR", logo: "/uploads/partners/sponsors/sipar.webp" }, { name: "Mind Books", logo: "/uploads/partners/sponsors/mind-books.webp" }, { name: "Bright Consultant Education & Travel", logo: "/uploads/partners/sponsors/bright.webp" }, { name: "New Gateway International School", logo: "/uploads/partners/sponsors/new-gateway.webp" }, { name: "Domrey Mother & Child Clinic", logo: "/uploads/partners/sponsors/domrey.webp" }, { name: "Lewis Fong Tennis – The KK Biz", logo: "/uploads/partners/sponsors/lewis-fong.webp" }, { name: "Educational Broadcasting Cambodia (EBC)", logo: "/uploads/partners/sponsors/ebc.webp" }] },
           { tier: "F&B Vendors", items: [{ name: "Krong Cafe", logo: "/uploads/partners/sponsors/krong-cafe.webp" }, { name: "Eagle Specialty Coffee", logo: "/uploads/partners/sponsors/eagle-coffee.webp" }, { name: "Heeretea", logo: "/uploads/partners/sponsors/heeretea.webp" }, { name: "KaoCup", logo: "/uploads/partners/sponsors/kaocup.webp" }, { name: "Slerk Krey", logo: "/uploads/partners/sponsors/slerk-krey.webp" }] },
         ],
         year: "2026",
@@ -740,7 +769,7 @@ export const PROGRAM_PAGES: Record<string, ProgramPage> = {
           { tier: "Diamond Sponsor", items: [{ name: "British Embassy Phnom Penh", logo: "/uploads/partners/British-Embassy.png" }] },
           { tier: "Platinum Sponsor", items: [{ name: "Ministry of Environment", logo: "/uploads/partners/home/moe.webp" }] },
           { tier: "Gold Sponsor", items: [{ name: "Smart Axiata", logo: "/uploads/partners/sponsors/smart.webp" }] },
-          { tier: "Partners", items: [{ name: "Paragon Education", logo: "/uploads/partners/home/paragon.webp" }, { name: "KILAT Events", logo: "/uploads/partners/sponsors/kilat.webp" }, { name: "MYTEB", logo: "/uploads/partners/sponsors/myteb.webp" }, { name: "SparkX Academy", logo: "/uploads/partners/sponsors/sparkx.webp" }, { name: "SnoopEdu", logo: "/uploads/partners/sponsors/snoopedu.webp" }, { name: "SIPAR", logo: "/uploads/partners/sponsors/sipar.webp" }, { name: "AUPP Leager Academy", logo: "/uploads/partners/home/aupp.webp" }, { name: "V-Media", logo: "/uploads/partners/sponsors/v-media.webp" }, { name: "Bright Consultant Education & Travel", logo: "/uploads/partners/sponsors/bright.webp" }, { name: "CocoFarm" }] },
+          { tier: "Partners", items: [{ name: "Paragon Education", logo: "/uploads/partners/home/paragon.webp" }, { name: "KILAT Events", logo: "/uploads/partners/sponsors/kilat.webp" }, { name: "MYTEB", logo: "/uploads/partners/sponsors/myteb.webp" }, { name: "SparkX Academy", logo: "/uploads/partners/sponsors/sparkx.webp" }, { name: "SnoopEdu", logo: "/uploads/partners/sponsors/snoopedu.webp" }, { name: "SIPAR", logo: "/uploads/partners/sponsors/sipar.webp" }, { name: "AUPP Leager Academy", logo: "/uploads/partners/home/aupp.webp" }, { name: "V-Media", logo: "/uploads/partners/sponsors/v-media.webp" }, { name: "Bright Consultant Education & Travel", logo: "/uploads/partners/sponsors/bright.webp" }, { name: "CocoFarm", logo: "/uploads/partners/sponsors/cocofarm.webp" }] },
         ],
         year: "2025",
         video: "0qBF2vCrlmA",
@@ -762,6 +791,14 @@ export const PROGRAM_PAGES: Record<string, ProgramPage> = {
       },
       {
         slug: "2024",
+        // sponsors (sponsor sheet)
+        sponsors: [
+          { tier: "Supported by", items: [{ name: "Ministry of Education, Youth and Sport", logo: "/uploads/partners/home/moeys.webp" }, { name: "Ministry of Environment", logo: "/uploads/partners/home/moe.webp" }, { name: "Ministry of Industry, Science, Technology & Innovation", logo: "/uploads/partners/home/misti.webp" }] },
+          { tier: "Gold Sponsors", items: [{ name: "Ministry of Environment", logo: "/uploads/partners/home/moe.webp" }, { name: "Smart Axiata", logo: "/uploads/partners/sponsors/smart.webp" }] },
+          { tier: "Partners", items: [{ name: "Paragon Education", logo: "/uploads/partners/home/paragon.webp" }, { name: "Paragon International University", logo: "/uploads/partners/sponsors/paragon-iu.webp" }, { name: "Khmer Enterprise", logo: "/uploads/partners/sponsors/khmer-enterprise.webp" }, { name: "KILAT Events", logo: "/uploads/partners/sponsors/kilat.webp" }, { name: "Social Compass", logo: "/uploads/partners/sponsors/social-compass.webp" }] },
+          { tier: "Media Partners", items: [{ name: "Tribal", logo: "/uploads/partners/sponsors/tribal.webp" }, { name: "8Teen Production", logo: "/uploads/partners/sponsors/8teen.webp" }, { name: "National Radio of Cambodia (RNK)", logo: "/uploads/partners/sponsors/radio-cambodia.webp" }] },
+          { tier: "In-kind Sponsors", items: [{ name: "AEON Mall", logo: "/uploads/partners/AEON-Mall.jpg" }, { name: "E-Penh", logo: "/uploads/partners/sponsors/e-penh.webp" }, { name: "Central Hospital", logo: "/uploads/partners/sponsors/central-hospital.webp" }] },
+        ],
         year: "2024",
         video: "XkeGbH6NbQQ",
         date: "10–11 May 2024",
@@ -900,7 +937,7 @@ export const PROGRAM_PAGES: Record<string, ProgramPage> = {
     whatIsTitle: "What is ICIA?",
     whatIs:
       "The International Creativity and Innovation Award (ICIA), initiated by Krya Global and Crebiz Factory, is more than a competition: it is a learning platform where students turn bold ideas into real solutions. STEMEOC brings ICIA to Cambodia in collaboration with the Ministry of Education, Youth and Sports, the Ministry of Tourism and the Ministry of Environment. Students compete in three categories: Inventor Wannabe, Innovation Challenge and Innovation Award.",
-    overviewImage: "/uploads/ICIA-Box.jpg",
+    overviewImage: "/uploads/events/icia-2026/03.jpg",
     stats: [
       { value: "27", label: "Countries" },
       { value: "33", label: "National selections" },
@@ -913,6 +950,10 @@ export const PROGRAM_PAGES: Record<string, ProgramPage> = {
       { src: "/uploads/682511379_1380390724134589_5403311687650702745_n.jpg", alt: "Participants on day 2 of the ICIA Global Round 2026" },
       { src: "/uploads/682141820_1380405444133117_32712812770791493_n.jpg", alt: "Cultural Night Party at the ICIA Global Round 2026" },
       { src: "/uploads/625262244_1310935147746814_8225481027416273051_n.jpg", alt: "ICIA 2026 Cambodia National Selection poster", contain: true },
+      { src: "/uploads/events/icia-2026/01.jpg", alt: "Participants on stage at the ICIA 2026 Global Round in Cambodia" },
+      { src: "/uploads/events/icia-2026/02.jpg", alt: "Students with kramas at the ICIA 2026 Global Round" },
+      { src: "/uploads/events/icia-2026/03.jpg", alt: "Team Cambodia at ICIA 2026" },
+      { src: "/uploads/events/icia-2026/awards.jpg", alt: "Award ceremony at the ICIA 2026 Global Round" },
     ],
     events: [
       {
@@ -1058,12 +1099,12 @@ export const PROGRAM_PAGES: Record<string, ProgramPage> = {
   },
 
   "eco-stem": {
-    heroTitle: "Eco-STEM",
+    heroTitle: "ECO-STEM",
     summary:
-      "Eco-STEM empowers students to develop innovative, sustainable solutions to environmental challenges, fostering eco-conscious leadership and action in their communities.",
-    whatIsTitle: "What is Eco-STEM?",
+      "ECO-STEM is an initiative that integrates STEM education with environmental awareness. It encourages students to explore innovative and sustainable solutions to environmental challenges while taking an active role in promoting sustainability within their communities.",
+    whatIsTitle: "What is ECO-STEM?",
     whatIs:
-      "Environmental stewardship is one of STEMEOC's core values. Through Eco-STEM (formerly Eco Heroes), students take what they learn in science and engineering out into their communities: clean-up days, plastic-awareness tours, and green-innovation projects at the STEM Festival. The 18th Annual Cambodia STEM Festival alone avoided more than 10,000 single-use plastic items.",
+      "Environmental stewardship is a key commitment of STEMEOC. Through ECO-STEM (formerly known as Eco Heroes), we aim to raise environmental awareness and encourage students to apply their STEM knowledge to sustainability challenges.\n\nThe initiative encompasses community clean-up activities, plastic awareness campaigns and green innovation projects showcased at the annual Cambodia STEM Festival. As part of our commitment to sustainable practices, the 18th Annual Cambodia STEM Festival prevented the use of more than 10,000 single-use plastic items.",
     overviewImage: "/uploads/Artboard-5.png",
     stats: [
       { value: "5", label: "Provinces Covered" },
@@ -1073,6 +1114,8 @@ export const PROGRAM_PAGES: Record<string, ProgramPage> = {
     ],
     sections: [],
     photos: [
+      { src: "/uploads/events/cleanup-2024/01.jpg", alt: "Students carrying collection bags during Eco-Hero Clean-up Day 2024" },
+      { src: "/uploads/events/cleanup-2024/02.jpg", alt: "Volunteers collecting waste on Eco-Hero Clean-up Day 2024" },
       { src: "/uploads/events/plastic-odyssey-2019/01.jpg", alt: "Eco Heroes students on the deck of the Plastic Odyssey ship" },
       { src: "/uploads/events/plastic-odyssey-2019/02.jpg", alt: "Students and guides with worksheets aboard Plastic Odyssey" },
       { src: "/uploads/events/plastic-odyssey-2019/03.jpg", alt: "Students exploring the Plastic Odyssey ship's lab and library" },
@@ -1082,19 +1125,61 @@ export const PROGRAM_PAGES: Record<string, ProgramPage> = {
     ],
     events: [
       {
+        slug: "wcs-keo-seima-2025",
+        year: "2025",
+        date: "12–14 August 2025",
+        title: "Educational Trip to Keo Seima Wildlife Sanctuary",
+        venue: "Keo Seima Wildlife Sanctuary, Mondulkiri",
+        summary:
+          "A three-day field trip to Keo Seima Wildlife Sanctuary for students from 31 schools and universities, supported by the Keo Seima REDD+ Project.",
+        body: [
+          "STEMEOC organised a three-day, two-night educational field trip to the Keo Seima Wildlife Sanctuary in Mondulkiri Province, from 12 to 14 August 2025. The programme brought together students from 31 public and private high schools and universities in Phnom Penh. This initiative was supported by the Keo Seima REDD+ Project.",
+          "On behalf of STEMEOC, we are truly excited, grateful and deeply honoured that the Deputy Director of the Department of Environment and the Head of the Keo Seima Wildlife Sanctuary Office granted us the opportunity to lead this trip for our participating students.",
+          "We hope that this field trip has given the students new experiences and valuable knowledge about forest conservation, wildlife and biodiversity in the Keo Seima area, and that it will inspire them to share these insights with others and contribute to the protection of forests and biodiversity in Cambodia.",
+        ],
+        stats: [{ value: "31", label: "Schools and universities" }],
+        sponsors: [
+          {
+            tier: "Supported by",
+            items: [
+              { name: "Keo Seima REDD+ Project", logo: "/uploads/partners/sponsors/ksws-redd.webp" },
+              { name: "Wildlife Conservation Society (WCS)", logo: "/uploads/partners/sponsors/wcs.webp" },
+            ],
+          },
+        ],
+        hero: "/uploads/events/keo-seima-2025/hero.webp",
+        image: "/uploads/events/keo-seima-2025/01.webp",
+        // From the STEM Cambodia Facebook post, 18 August 2025.
+        photos: [
+          { src: "/uploads/events/keo-seima-2025/01.webp", alt: "Students and staff with the trip banner beside the bus in Mondulkiri" },
+          { src: "/uploads/events/keo-seima-2025/02.webp", alt: "Group photo on the grassland hills of Keo Seima" },
+          { src: "/uploads/events/keo-seima-2025/03.webp", alt: "Guests and students at the welcome session in Keo Seima" },
+          { src: "/uploads/events/keo-seima-2025/04.webp", alt: "Students walking along a forest trail" },
+          { src: "/uploads/events/keo-seima-2025/05.webp", alt: "Students on a viewing deck at sunset" },
+          { src: "/uploads/events/keo-seima-2025/06.webp", alt: "Students and rangers gathered in the forest" },
+          { src: "/uploads/events/keo-seima-2025/07.webp", alt: "Students posing behind the Keo Seima Wildlife Sanctuary welcome board" },
+          { src: "/uploads/events/keo-seima-2025/08.webp", alt: "Group photo with guides under the forest trees" },
+        ],
+      },
+      {
         slug: "cleanup-day-2024",
         year: "2024",
         date: "8 June 2024",
-        title: "Eco-Hero Cleanup Day 2024",
+        title: "Eco-Hero Clean-up Day 2024",
         venue: "Mean Commune, Ou Reang Ov District",
         summary:
-          "Students, volunteers, local authorities and the Ministry of Environment cleaned public spaces as part of the national \"Clean Cambodia, Khmer Can Do It\" movement.",
+          "As part of the national \"Clean Cambodia, Khmer Can Do It\" campaign, STEMEOC brought together students, volunteers, local authorities and the Ministry of Environment to clean public spaces.",
         body: [
-          "Eco-Hero Cleanup Day brought students and volunteers together with local authorities and representatives of the Ministry of Environment in Mean Commune, Ou Reang Ov District.",
-          "Participants cleaned public spaces, collected waste and promoted sustainable practices in the community, as part of the national \"Clean Cambodia, Khmer Can Do It\" movement.",
+          "As part of the national \"Clean Cambodia, Khmer Can Do It\" campaign, STEMEOC brought together students, volunteers, local authorities and the Ministry of Environment to clean public spaces and promote environmental responsibility within local communities.",
+          "Beyond the clean-up activities, the initiative aimed to raise awareness of plastic pollution and the importance of responsible waste management. By actively involving students in community-based environmental activities, we hope to encourage more sustainable everyday practices and foster a greater sense of responsibility towards the environment.",
         ],
-        image: "/uploads/Eco-Hero-Logo.png",
-        imageContain: true,
+        image: "/uploads/events/cleanup-2024/01.jpg",
+        photos: [
+          { src: "/uploads/events/cleanup-2024/01.jpg", alt: "Students carrying collection bags during Eco-Hero Clean-up Day 2024" },
+          { src: "/uploads/events/cleanup-2024/02.jpg", alt: "Volunteers collecting waste along the road on Eco-Hero Clean-up Day 2024" },
+          { src: "/uploads/events/cleanup-2024/03.jpg", alt: "Opening speech with local authorities at Eco-Hero Clean-up Day 2024" },
+          { src: "/uploads/events/cleanup-2024/04.jpg", alt: "Two volunteers picking up plastic waste in the greenery" },
+        ],
       },
       {
         slug: "green-festival-2024",
@@ -1114,18 +1199,23 @@ export const PROGRAM_PAGES: Record<string, ProgramPage> = {
       {
         slug: "plastic-odyssey-2019",
         hero: "/uploads/events/plastic-odyssey-2019/hero.webp",
-        year: "2019",
-        date: "September 2019",
-        title: "Plastic Odyssey Tour 2019",
-        summary: "Eco Heroes students took an eye-opening tour exploring plastic pollution and how to beat it.",
+        year: "2024",
+        date: "September 2024",
+        title: "Plastic Odyssey Educational Visit 2024",
+        summary: "Eco Heroes students boarded the Plastic Odyssey during its stopover in Phnom Penh to learn about plastic pollution and recycling.",
         body: [
-          "Eco Heroes students set out on the Plastic Odyssey, an eye-opening exploration tour about plastic pollution and its effect on the environment.",
+          "In September 2024, students participating in STEMEOC’s Eco Heroes initiative had the opportunity to board the Plastic Odyssey during its stopover in Phnom Penh.",
+          "Plastic Odyssey is an international expedition launched in 2022 to combat plastic pollution and promote sustainable waste management solutions. Serving as a floating laboratory and recycling workshop, the vessel travels around the world to explore innovative recycling technologies and share practical solutions to reducing plastic waste.",
+          "The educational visit provided students with an opportunity to deepen their understanding of plastic pollution and its environmental impact, while learning about recycling technologies and alternatives to single-use plastics.",
+          "Through this experience, STEMEOC aimed to demonstrate the role of science and technology in addressing environmental challenges and encourage students to adopt more sustainable practices in their daily lives.",
         ],
         // From the "Eco Heroes Embark on an Eye-Opening Plastic Odyssey Exploration Tour" post on the old site.
         photos: [
           { src: "/uploads/events/plastic-odyssey-2019/01.jpg", alt: "Eco Heroes students on the deck of the Plastic Odyssey ship" },
           { src: "/uploads/events/plastic-odyssey-2019/02.jpg", alt: "Eco Heroes students and guides with their worksheets aboard the Plastic Odyssey" },
           { src: "/uploads/events/plastic-odyssey-2019/03.jpg", alt: "Students exploring the Plastic Odyssey ship's lab and library" },
+          { src: "/uploads/events/plastic-odyssey-2019/04.jpg", alt: "Eco Heroes students listening to a talk aboard the Plastic Odyssey" },
+          { src: "/uploads/events/plastic-odyssey-2019/05.jpg", alt: "A Plastic Odyssey crew member showing students the ship's bridge" },
         ],
       },
     ],
@@ -1186,4 +1276,19 @@ export const PROGRAM_PAGES: Record<string, ProgramPage> = {
 /** One edition of a program, or undefined. */
 export function getProgramEvent(programSlug: string, eventSlug: string) {
   return PROGRAM_PAGES[programSlug]?.events?.find((e) => e.slug === eventSlug);
+}
+
+// every event sponsor, deduped, vendors skipped
+export function allSponsors(first: { name: string; logoUrl: string }[] = []) {
+  const out = [...first];
+  for (const page of Object.values(PROGRAM_PAGES))
+    for (const event of page.events ?? [])
+      for (const tier of event.sponsors ?? []) {
+        if (/vendor/i.test(tier.tier)) continue;
+        for (const { name, logo } of tier.items) {
+          if (!logo || out.some((p) => p.logoUrl === logo || name.startsWith(p.name) || p.name.startsWith(name))) continue;
+          out.push({ name, logoUrl: logo });
+        }
+      }
+  return out;
 }

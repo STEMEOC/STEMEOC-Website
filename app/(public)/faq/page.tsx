@@ -20,7 +20,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const { dict } = await getDictionary();
   return {
     title: dict.faq.metaTitle,
-    description: dict.faq.hero.body,
+    description: dict.footer.questions.body,
   };
 }
 
@@ -59,9 +59,6 @@ export default async function FaqPage() {
             <h1 className="mt-4 max-w-4xl font-display text-4xl font-bold uppercase leading-tight tracking-tight text-white md:text-6xl lg:text-7xl">
               {f.hero.title}
             </h1>
-            <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/90 md:text-xl">
-              {f.hero.body}
-            </p>
           </Reveal>
         </div>
 

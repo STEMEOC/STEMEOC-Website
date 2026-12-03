@@ -1,18 +1,25 @@
 import Image from "next/image";
 
-// partner logo marquee
-export function PartnerLogos({ partners }: { partners: { name: string; logoUrl: string }[] }) {
+type Partner = { name: string; logoUrl: string };
+
+// top row: government
+const TOP = /^Ministry/;
+
+// partner logo grid
+export function PartnerLogos({ partners }: { partners: Partner[] }) {
+  const ministries = partners.filter((p) => TOP.test(p.name));
+  const others = partners.filter((p) => !TOP.test(p.name));
+
   return (
-    <div className="group overflow-hidden motion-reduce:overflow-x-auto">
-      {/* two copies so the -50% loop is seamless */}
-      <div className="flex w-max animate-marquee [--marquee-duration:40s] group-hover:[animation-play-state:paused] motion-reduce:animate-none">
-        {[0, 1].map((copy) => (
-          <ul key={copy} aria-hidden={copy === 1 || undefined} className="flex shrink-0 items-center gap-16 pr-16 md:gap-24 md:pr-24">
-            {partners.map((partner) => (
+    <div className="flex flex-col items-center gap-10 md:gap-14">
+      {[ministries, others].map((group, i) =>
+        group.length ? (
+          <ul key={i} className="flex flex-wrap items-center justify-center gap-x-12 gap-y-8 md:gap-x-20">
+            {group.map((partner) => (
               <li key={partner.name}>
                 <Image
                   src={partner.logoUrl}
-                  alt={copy === 1 ? "" : partner.name}
+                  alt={partner.name}
                   width={240}
                   height={240}
                   className="h-14 w-auto max-w-44 object-contain md:h-20 md:max-w-56"
@@ -20,8 +27,8 @@ export function PartnerLogos({ partners }: { partners: { name: string; logoUrl: 
               </li>
             ))}
           </ul>
-        ))}
-      </div>
+        ) : null,
+      )}
     </div>
   );
 }

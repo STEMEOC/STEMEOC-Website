@@ -100,7 +100,7 @@ export function AboutTabs({
             ? `shrink-0 whitespace-nowrap rounded-full px-5 py-2 text-sm font-semibold press md:text-base ${
                 active === tab.id ? `${tone} text-white` : "border border-navy/30 text-navy/70 hover:text-navy"
               }`
-            : `relative shrink-0 whitespace-nowrap px-5 text-xl leading-10 press first:pl-0 not-first:border-l ${tone} md:px-6 md:text-xl md:leading-10 ${
+            : `relative shrink-0 whitespace-nowrap px-5 text-xl leading-10 press first:pl-0 not-first:border-l ${tone} md:px-6 md:leading-10 ${
                 active === tab.id ? "font-semibold" : "font-normal"
               }`
         }
@@ -132,7 +132,7 @@ export function AboutTabs({
             {tabs.map((tab, i) =>
               light
                 ? tabButton(tab, i, activeTone, "", true)
-                : tabButton(tab, i, "border-white/70 text-white hover:text-white/75", "bg-white"),
+                : tabButton(tab, i, "border-white/40 text-white/70 hover:text-white aria-selected:font-bold aria-selected:text-white md:text-2xl", "bg-white"),
             )}
           </div>
         </div>

@@ -15,7 +15,7 @@ const pill: Variants = {
   shown: (i: number) => ({
     scale: 1,
     opacity: 1,
-    transition: { delay: 0.2 + i * STEP, type: "spring", stiffness: 260, damping: 16 },
+    transition: { delay: 0.2 + i * STEP * 0.7, type: "spring", stiffness: 260, damping: 16 },
   }),
 };
 const text: Variants = {
@@ -23,7 +23,7 @@ const text: Variants = {
   shown: (i: number) => ({
     y: 0,
     opacity: 1,
-    transition: { delay: 0.35 + i * STEP, duration: 0.7, ease: EASE },
+    transition: { delay: 0.35 + i * STEP * 0.7, duration: 0.7, ease: EASE },
   }),
 };
 
@@ -34,15 +34,15 @@ export function Timeline({ items }: { items: readonly { year: string; title: str
       initial="hidden"
       whileInView="shown"
       viewport={{ once: true, amount: 0.4 }}
-      className="relative mt-14 grid gap-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8"
+      className="relative mt-14 grid gap-10 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8 2xl:grid-cols-6"
     >
       <motion.span
         aria-hidden
         variants={line}
-        className="absolute left-0 right-0 top-5 hidden h-0.5 origin-left bg-navy lg:block"
+        className="absolute left-0 right-0 top-5 hidden h-0.5 origin-left bg-navy 2xl:block"
       />
       {items.map((item, i) => (
-        <li key={item.year} className="relative">
+        <li key={item.year + item.title} className="relative">
           <motion.span
             custom={i}
             variants={pill}

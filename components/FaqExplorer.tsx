@@ -33,7 +33,7 @@ const CATEGORY_META: Record<
     badgeClass: "bg-green text-white",
   },
   event: {
-    label: "Event",
+    label: "Events",
     icon: CalendarBlank,
     badgeClass: "bg-red text-white",
   },
@@ -43,7 +43,7 @@ const CATEGORY_META: Record<
     badgeClass: "bg-orange text-white",
   },
   "get-involve": {
-    label: "Get Involve",
+    label: "Get Involved",
     icon: Handshake,
     badgeClass: "bg-blue text-white",
   },
@@ -85,11 +85,11 @@ export function FaqJumpPills() {
           <CalendarBlank size={15} weight="fill" />
         </span>
         <span className="font-display text-xs font-bold text-navy sm:text-sm md:text-base">
-          Event
+          Events
         </span>
       </button>
 
-      {/* Row 2: Students (Orange), Get Involve (Blue) */}
+      {/* Row 2: Students (Orange), Get Involved (Blue) */}
       <button
         type="button"
         onClick={() => scrollTo("faq-section-students")}
@@ -112,7 +112,7 @@ export function FaqJumpPills() {
           <Handshake size={15} weight="fill" />
         </span>
         <span className="font-display text-xs font-bold text-navy sm:text-sm md:text-base">
-          Get Involve
+          Get Involved
         </span>
       </button>
     </div>

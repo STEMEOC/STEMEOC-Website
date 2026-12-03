@@ -56,7 +56,7 @@ export default async function ProgramEventPage({ params }: PageProps<"/projects/
   const photos = [...(event.photos ?? []), ...(event.winners?.photos ?? [])].filter(
     (p) => !p.contain && p.src !== event.image,
   );
-  const stackPhotos = photos.slice(0, 3);
+  const stackPhotos = photos.slice(0, 10);
   // hero images
   const heroPhoto = event.hero ?? (event.image && !event.imageContain ? event.image : photos[0]?.src);
   const heroCard = heroPhoto ? (event.imageContain ? event.image : undefined) : (event.image ?? logo);
@@ -161,8 +161,8 @@ export default async function ProgramEventPage({ params }: PageProps<"/projects/
           </div>
         </Reveal>
         {stackPhotos.length > 0 && (
-          <Reveal delay={0.1} className="mx-auto w-full max-w-md lg:mr-0">
-            <PhotoStack photos={stackPhotos} label={e.nextPhoto} />
+          <Reveal delay={0.1} className="mx-auto w-full max-w-xl lg:mr-0">
+            <PhotoStack photos={stackPhotos} labels={{ prev: e.prevPhoto, next: e.nextPhoto }} />
           </Reveal>
         )}
       </section>

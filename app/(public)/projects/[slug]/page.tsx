@@ -161,6 +161,11 @@ export default async function ProgramPage({ params }: PageProps<"/projects/[slug
                   {title}
                 </h1>
                 <p className="mt-6 max-w-2xl text-base leading-relaxed text-white/90 md:text-lg">{summary}</p>
+                {!page?.preRegisterUrl && (
+                  <Link href="/get-involved" className={`${pillButton} mt-8 btn-sweep text-white hover:text-navy`}>
+                    {dict.common.getInvolved}
+                  </Link>
+                )}
               </Reveal>
               {logo && (
                 <Reveal delay={0.15} className="flex justify-center lg:justify-end">
@@ -190,9 +195,11 @@ export default async function ProgramPage({ params }: PageProps<"/projects/[slug
                 {t.preRegister}
               </Link>
             )}
-            <Link href="/apply" className={`${pillButton} btn-sweep text-white hover:text-navy`}>
-              {dict.common.getInvolved}
-            </Link>
+            {page?.preRegisterUrl && (
+              <Link href="/get-involved" className={`${pillButton} btn-sweep text-white hover:text-navy`}>
+                {dict.common.getInvolved}
+              </Link>
+            )}
           </>
         }
         tabs={[

@@ -2,13 +2,23 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "@phosphor-icons/react/dist/ssr";
+import { ClipboardText, PaperPlaneTilt, PencilSimpleLine } from "@phosphor-icons/react/dist/ssr";
+import { getPublishedForms } from "@/lib/content";
 import { getDictionary } from "@/lib/i18n";
 import { PARTNERS } from "@/lib/brand";
+import { allSponsors } from "@/lib/program-pages";
 import { PageTransition } from "@/components/motion/PageTransition";
 import { Reveal } from "@/components/motion/Reveal";
 import { YouTubePlayer } from "@/components/YouTubePlayer";
 import { QuestionsBand } from "@/components/QuestionsBand";
 import { PartnerLogos } from "@/components/PartnerLogos";
+import { OpportunityExplorer } from "@/components/OpportunityExplorer";
+
+const STEPS = [
+  { title: "Pick an application", body: "Select one program that suits you best", icon: ClipboardText },
+  { title: "Fill out the form", body: "Tell us about yourself", icon: PencilSimpleLine },
+  { title: "Waiting for the result", body: "Hear back from us through e-mail and telegram", icon: PaperPlaneTilt },
+];
 
 const STORY_VIDEO = "NKvKym71_o0";
 
@@ -23,7 +33,7 @@ const HELP_CARDS = [
   {
     key: "volunteer",
     image: "/uploads/682141820_1380405444133117_32712812770791493_n.jpg",
-    href: "/apply",
+    href: "#opportunities",
   },
   {
     key: "partnership",
@@ -32,12 +42,12 @@ const HELP_CARDS = [
   },
   {
     key: "internship",
-    image: "/uploads/CRO-4-scaled.jpg",
-    href: "/apply",
+    image: "/uploads/events/stem-sisters/05.jpg",
+    href: "#opportunities",
   },
   {
     key: "sponsorship",
-    image: "/uploads/DSC02178-1-scaled-e1780366784828.webp",
+    image: "/uploads/events/cro-2024/02.jpg",
     href: "/contact",
   },
 ] as const;
@@ -51,7 +61,7 @@ export async function generateMetadata(): Promise<Metadata> {
 }
 
 export default async function GetInvolvedPage() {
-  const { dict } = await getDictionary();
+  const [forms, { dict }] = await Promise.all([getPublishedForms(), getDictionary()]);
   const t = dict.getInvolvedPage;
 
   return (
@@ -59,7 +69,7 @@ export default async function GetInvolvedPage() {
       {/* Hero Section */}
       <section className="relative -mt-(--header-h) overflow-hidden bg-navy pt-(--header-h) text-white">
         <Image
-          src="/uploads/stemfest-hero.webp"
+          src="/uploads/events/festival-2025/06.jpg"
           alt=""
           fill
           priority
@@ -77,11 +87,36 @@ export default async function GetInvolvedPage() {
             <h1 className="mt-4 max-w-3xl font-display text-4xl font-bold uppercase leading-tight tracking-tight text-white md:text-6xl lg:text-7xl">
               {t.hero.title}
             </h1>
-            <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/90 md:text-xl">
+            <p className="mt-5 max-w-3xl text-base leading-relaxed text-white/90 md:text-xl">
               {t.hero.body}
             </p>
+            <p className="mt-4 max-w-3xl text-base font-semibold leading-relaxed md:text-xl">{t.hero.body2}</p>
           </Reveal>
         </div>
+      </section>
+
+      {/* Current opportunities */}
+      <section id="opportunities" className="container-site scroll-mt-32 py-16 md:py-24">
+        <Reveal className="mb-10 max-w-3xl">
+          <h2 className="font-display text-3xl font-bold text-navy md:text-4xl lg:text-5xl">{t.opportunitiesTitle}</h2>
+          <p className="mt-4 text-base leading-relaxed text-navy/80 md:text-lg">{t.opportunitiesBody}</p>
+        </Reveal>
+        <OpportunityExplorer dbForms={forms} />
+        <ol className="mt-12 grid gap-6 md:grid-cols-3 md:gap-7">
+          {STEPS.map(({ title, body, icon: Icon }, i) => (
+            <li key={title}>
+              <Reveal delay={0.05 * (i + 1)} className="flex h-full flex-col rounded-[2rem] bg-[#f5f7fa] p-8 sm:p-9">
+              <span className="flex items-start justify-between gap-4">
+                <span className="font-display text-xl font-bold text-navy sm:text-2xl">{title}</span>
+                <span className="flex size-10 shrink-0 items-center justify-center rounded-full bg-navy text-white">
+                  <Icon size={20} weight="fill" />
+                </span>
+              </span>
+                <span className="mt-4 text-sm leading-relaxed text-navy/70">{body}</span>
+              </Reveal>
+            </li>
+          ))}
+        </ol>
       </section>
 
       {/* Section 2: Why work with us? */}
@@ -97,8 +132,8 @@ export default async function GetInvolvedPage() {
               />
               <div className="relative aspect-[4/3] overflow-hidden rounded-[2rem] bg-placeholder shadow-xl md:rounded-[2.5rem]">
                 <Image
-                  src="/uploads/STEM-Group.jpg"
-                  alt="Cambodian students and organizers celebrating together"
+                  src="/uploads/events/festival-2025/04.jpg"
+                  alt="Guests exploring student projects at the Cambodia STEM Festival 2025"
                   fill
                   sizes="(max-width: 1024px) 100vw, 600px"
                   className="object-cover"
@@ -115,14 +150,15 @@ export default async function GetInvolvedPage() {
 
             <ul className="mt-8 space-y-5 md:mt-10 md:space-y-6">
               {t.whyWorkWithUs.points.map((point, i) => (
-                <li key={point} className="flex items-center gap-4 md:gap-5">
+                <li key={point.title} className="flex items-start gap-4 md:gap-5">
                   <span
                     className={`flex size-10 shrink-0 items-center justify-center rounded-full font-body text-sm font-bold shadow-xs md:size-12 md:text-base ${POINT_COLORS[i % POINT_COLORS.length]}`}
                   >
                     {String(i + 1).padStart(2, "0")}
                   </span>
-                  <span className="font-body text-base font-semibold leading-snug text-navy md:text-lg">
-                    {point}
+                  <span>
+                    <span className="block font-body text-base font-bold leading-snug text-navy md:text-lg">{point.title}</span>
+                    <span className="mt-1 block text-sm leading-relaxed text-navy/75 md:text-base">{point.body}</span>
                   </span>
                 </li>
               ))}
@@ -133,16 +169,7 @@ export default async function GetInvolvedPage() {
 
       {/* Section 3: Your support matters + Video Frame */}
       <section className="container-site py-12 md:py-20 lg:py-24">
-        <div className="grid items-center gap-12 lg:grid-cols-[1.1fr_1fr] lg:gap-16 xl:gap-20">
-          {/* Left: Text */}
-          <Reveal>
-            <h2 className="font-display text-3xl font-bold text-navy md:text-4xl lg:text-5xl">
-              {t.supportMatters.title}
-            </h2>
-            <p className="mt-6 text-base leading-relaxed text-navy/80 md:text-lg md:text-justify">
-              {t.supportMatters.body}
-            </p>
-          </Reveal>
+        <div className="mx-auto max-w-4xl">
 
           {/* Right: Video player with navy offset frame */}
           <Reveal delay={0.15}>
@@ -226,7 +253,7 @@ export default async function GetInvolvedPage() {
           {t.partnersTitle}
         </h2>
         <div className="mt-10">
-          <PartnerLogos partners={PARTNERS} />
+          <PartnerLogos partners={allSponsors(PARTNERS)} />
         </div>
       </section>
 

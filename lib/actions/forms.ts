@@ -141,6 +141,7 @@ async function resolveCoverImageUrl(formData: FormData): Promise<string | null> 
 async function revalidateForms() {
   await invalidateTag("forms");
   revalidatePath("/apply");
+  revalidatePath("/get-involved");
   revalidatePath("/admin/forms");
 }
 

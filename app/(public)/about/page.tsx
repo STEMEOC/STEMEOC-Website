@@ -5,6 +5,7 @@ import { ArrowRight, Compass, Flask, Handshake, Lightbulb, Target, UsersThree } 
 import { getSiteStats, getTeamMembers } from "@/lib/content";
 import { getDictionary } from "@/lib/i18n";
 import { PARTNERS } from "@/lib/brand";
+import { allSponsors } from "@/lib/program-pages";
 import { PageTransition } from "@/components/motion/PageTransition";
 import { Reveal } from "@/components/motion/Reveal";
 import { StatBoxes } from "@/components/StatBoxes";
@@ -41,9 +42,9 @@ export default async function AboutPage() {
         <HeroSlideshow
           images={[
             "/uploads/about/about-hero-v4.webp",
-            "/uploads/about/team-1458.webp",
-            "/uploads/about/team-1300-v2.webp",
+            "/uploads/events/icia-2026/01.jpg",
             "/uploads/STEM-Group.jpg",
+            "/uploads/events/icia-2026/02.jpg",
           ]}
         />
         {/* scrim */}
@@ -65,7 +66,7 @@ export default async function AboutPage() {
               </Link>
               <Magnetic strength={0.25}>
                 <Link
-                  href="/apply"
+                  href="/get-involved"
                   className="inline-flex items-center rounded-full bg-blue px-7 py-2.5 font-display text-base font-bold text-white press hover:-translate-y-0.5 hover:bg-blue-deep"
                 >
                   {t.getInvolved}
@@ -80,9 +81,11 @@ export default async function AboutPage() {
       <section className="relative">
         <div className="absolute bottom-full left-0 h-10 translate-y-px w-[85%] bg-white tab-slant-top [--slant:3rem] md:h-14 md:w-[55%] md:[--slant:5rem]" />
         <div className="container-site py-12 md:py-16">
-          <Reveal className="max-w-2xl">
+          <Reveal className="max-w-4xl">
             <h2 className="font-display text-3xl font-bold md:text-5xl">{a.story.title}</h2>
-            <p className="mt-4 text-base md:text-lg md:text-justify">{a.story.body}</p>
+            {[a.story.body, ...a.story.more].map((para) => (
+              <p key={para.slice(0, 24)} className="mt-4 text-base leading-relaxed md:text-lg">{para}</p>
+            ))}
           </Reveal>
 
           <Timeline items={a.timeline} />
@@ -156,20 +159,11 @@ export default async function AboutPage() {
         </div>
       </section>
 
-      {/* Partners */}
-      <section className="container-site pb-[clamp(4rem,8vw,9rem)]">
-        <h2 className="text-center font-body text-xl font-semibold text-[#6a6a6a] md:text-2xl">{t.partnersTitle}</h2>
-        <div className="mt-10">
-          <PartnerLogos partners={PARTNERS} />
-        </div>
-      </section>
-
       {/* Team */}
       {team.length > 0 && (
         <section id="team" className="scroll-mt-32 bg-paper section-y">
           <div className="container-site">
             <Reveal className="text-center">
-              <p className="text-base md:text-lg">{a.team.eyebrow}</p>
               <h2 className="font-display text-3xl font-bold md:text-4xl">{a.team.title}</h2>
             </Reveal>
             <ScrollRow className="mt-12 gap-5 md:gap-8" labels={{ prev: a.team.prev, next: a.team.next }}>
@@ -187,6 +181,14 @@ export default async function AboutPage() {
           </div>
         </section>
       )}
+
+      {/* Partners */}
+      <section className="container-site section-y">
+        <h2 className="text-center font-body text-xl font-semibold text-[#6a6a6a] md:text-2xl">{t.partnersTitle}</h2>
+        <div className="mt-10">
+          <PartnerLogos partners={allSponsors(PARTNERS)} />
+        </div>
+      </section>
 
       <QuestionsBand
         title={dict.footer.questions.title}

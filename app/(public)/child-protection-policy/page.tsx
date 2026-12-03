@@ -13,6 +13,7 @@ export async function generateMetadata(): Promise<Metadata> {
 // blocks
 function Block({ block }: { block: PolicyBlock }) {
   if ("p" in block) return <p className="mt-4 leading-relaxed text-ink/85 md:text-lg">{block.p}</p>;
+  if ("h" in block) return <h4 className="mt-8 font-display text-lg font-bold text-navy">{block.h}</h4>;
   if ("list" in block)
     return (
       <ol className="mt-4 list-[lower-alpha] space-y-2 pl-6 leading-relaxed text-ink/85 marker:font-bold marker:text-navy md:text-lg">

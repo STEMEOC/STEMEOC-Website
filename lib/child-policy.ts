@@ -1,18 +1,19 @@
-// Child Protection Policy STEMEOC_P001 v3.0, from public/docs/child-protection-policy.pdf. English only.
+// Child Protection Policy STEMEOC_P001 v4.0, from public/docs/child-protection-policy.pdf. English only.
 
 export type PolicyBlock =
   | { p: string }
+  | { h: string }
   | { list: readonly string[] }
   | { defs: readonly (readonly [string, string])[] };
 
 export type PolicySection = { id: string; num: string; title: string; sub?: boolean; blocks: readonly PolicyBlock[] };
 
 export const POLICY_META = {
-  code: "STEMEOC_P001 v3.0",
-  effective: "August 2024",
-  review: "August 2026",
+  code: "STEMEOC_P001 v4.0",
+  effective: "December 2026",
+  review: "December 2028",
   approvedBy: "Senior Management of STEMEOC (the Director and the Vice Chairperson)",
-  signedBy: "Mrs. Eang Nithijounie Dene, Executive Director",
+  signedBy: "Ms. Eang Nithijounie Dene, Executive Director",
   pdf: "/docs/child-protection-policy.pdf",
 };
 
@@ -23,19 +24,19 @@ export const POLICY_SECTIONS: readonly PolicySection[] = [
     title: "Introduction",
     blocks: [
       {
-        p: "STEM Education Organization for Cambodia (STEMEOC) is based in Phnom Penh and is a registered local NGO since 2016. Our mission is to re-invigorate the interest of Cambodia's next generation in Science, Technology, Engineering and Mathematics (STEM) by developing a passion for STEM careers at a young age. We offer innovative and fun programs, festivals, exhibitions and workshops for young students of Cambodia. Our work caters to Primary, Secondary and University students.",
+        p: "STEM Education Organization for Cambodia (STEMEOC) is a local non-governmental organisation based in Phnom Penh, Cambodia, and has been officially registered since 2016. STEMEOC is committed to advancing STEM education and expanding equitable access to learning opportunities across Cambodia. Through its educational programmes, festivals, competitions, exhibitions and workshops, STEMEOC seeks to foster curiosity, creativity and innovation among primary, secondary and university students.",
       },
       {
-        p: "STEMEOC is fully committed to Child Protection and has a zero tolerance approach towards abuse or exploitation of any kind. We believe that every child has the right to be protected and all adults have a shared responsibility to prevent child abuse and exploitation.",
+        p: "STEMEOC is fully committed to child protection and adopts a zero-tolerance approach towards all forms of child abuse, neglect and exploitation. STEMEOC recognises that every child has the right to protection from harm and that all adults have a shared responsibility to uphold this right.",
       },
       {
-        p: "This Child Protection Policy outlines our commitment to providing children who participate in STEMEOC activities with the safest possible environment. It also includes the expectations of all STEMEOC staff in the management of child protection risks and lays out the steps that will be taken against any STEMEOC staff who breach the code of conduct contained herein.",
+        p: "This Child Protection Policy outlines STEMEOC's commitment to creating and maintaining a safe, inclusive and supportive environment for all children who engage with the organisation. It establishes the minimum standards of conduct, responsibilities and procedures for preventing, identifying, reporting and responding to child protection concerns.",
       },
       {
-        p: "STEMEOC takes seriously our responsibility to promote child safe practices. We will take positive action towards preventing the employment of any individual who has been identified as a risk to children and will take stringent measures against any STEMEOC staff who abuses a child.",
+        p: "STEMEOC takes its responsibility to promote child-safe practices seriously and shall take proactive measures to identify and mitigate child protection risks across all aspects of its operations. This includes implementing safe recruitment practices, preventing individuals who pose a risk to children from engaging in relevant organisational activities, and taking appropriate disciplinary and corrective action in response to breaches of this policy.",
       },
       {
-        p: "All STEMEOC staff, paid or unpaid, and including volunteers and contractors, are bound by STEMEOC's Code of Conduct and policies. It is intended that this policy will set a minimum standard for all STEMEOC staff and their commitment will be evidenced through signing this policy along with the 'STEMEOC Policy Commitment Statement'.",
+        p: "All STEMEOC personnel, including board members, employees, interns, volunteers, consultants and contractors, are required to comply with this policy, STEMEOC's Code of Conduct and other relevant organisational policies. Their commitment to upholding these standards shall be formally acknowledged through signing this policy and the STEMEOC Policy Commitment Statement.",
       },
     ],
   },
@@ -46,7 +47,7 @@ export const POLICY_SECTIONS: readonly PolicySection[] = [
     sub: true,
     blocks: [
       {
-        p: "The overall goal of this policy is the effective protection of all children participating in STEMEOC activities from abuse of all kinds.",
+        p: "The overall goal of this policy is to safeguard all children who engage with STEMEOC from all forms of abuse, neglect, exploitation and harm. It seeks to promote a safe and protective environment for children and ensure that effective measures are in place to prevent and respond to child protection concerns.",
       },
     ],
   },
@@ -57,34 +58,44 @@ export const POLICY_SECTIONS: readonly PolicySection[] = [
     sub: true,
     blocks: [
       {
-        p: "The objective of this policy is to provide a practical guide to prevent child abuse at any STEMEOC activities and to set-out a range of strategies that will be implemented by all STEMEOC staff (including volunteers, partners, organizations and contractors). It also represents a statement of commitment by the STEMEOC and its staff to strictly abide by the principles and guidelines contained herein.",
+        p: "The objective of this policy is to provide practical guidance for preventing and responding to child abuse, neglect, exploitation and other forms of harm across all STEMEOC activities and operations. It establishes a framework of principles, procedures and measures to be implemented by all STEMEOC personnel, as well as partner organisations and external contractors involved in its activities. This policy also represents a formal commitment by STEMEOC and its personnel to uphold and comply with the child protection principles, standards and procedures set out herein.",
       },
     ],
   },
   {
     id: "principles",
     num: "1.3",
-    title: "Principles",
+    title: "Guiding Principles",
     sub: true,
     blocks: [
-      { p: "This policy is informed by a set of principles that are derived from UNCRC and include:" },
+      {
+        p: "This policy is informed by the principles of the United Nations Convention on the Rights of the Child (UNCRC) and is guided by the following commitments:",
+      },
       {
         defs: [
           [
-            "Zero tolerance of child exploitation and abuse",
-            "Child abuse is not tolerated by STEMEOC. STEMEOC takes an active approach to risk management and ensures that its staff are selected, trained and obligated accordingly. STEMEOC will not knowingly employ or use the services of anyone known or likely to pose an unacceptable risk to children.",
+            "Zero tolerance of child abuse, neglect and exploitation",
+            "STEMEOC adopts a zero-tolerance approach towards all forms of child abuse, neglect and exploitation. STEMEOC shall implement appropriate recruitment, screening, training and accountability measures to ensure that its personnel uphold child protection standards. STEMEOC shall not knowingly engage or employ any individual who poses an unacceptable risk to children. All child protection concerns shall be taken seriously and addressed promptly and appropriately.",
           ],
           [
-            "Management of child protection risk",
-            "While it is not possible to eliminate all risk of child abuse, sound and active management can minimize the likelihood or incidence of child abuse.",
+            "Proactive management of child protection risks",
+            "While it may not be possible to eliminate all child protection risks, STEMEOC recognises that proactive and effective risk management can significantly reduce the likelihood of harm. STEMEOC is committed to identifying, assessing, mitigating and monitoring child protection risks across its activities and operations.",
           ],
           [
-            "Sharing responsibility for child protection",
-            "STEMEOC recognizes its legal and moral accountability and the accountability of all individuals concerned for child protection. It regards child protection as the responsibility of all STEMEOC staff at all levels and requires the active support and cooperation of all involved with the organization, including employees, paid or unpaid, contractors, volunteers, visitors, supporters and sponsors.",
+            "Shared responsibility for child protection",
+            "STEMEOC recognises its legal, ethical and organisational responsibilities towards child protection. Child protection is a shared responsibility across all levels of the organisation and requires the active cooperation and commitment of all personnel, partners, contractors, visitors, supporters and sponsors.",
           ],
           [
-            "Recognition of the best interests of the child",
-            "STEMEOC places the interests of the child as its highest priority. Their physical and emotional security and welfare, along with the development of their abilities are its major concern and their protection will always be its highest value.",
+            "Best interests of the child",
+            "The best interests of the child shall be a primary consideration in all decisions and actions affecting children. STEMEOC is committed to protecting children's physical and emotional well-being, dignity, safety and development. Child protection considerations shall take precedence over competing organisational interests.",
+          ],
+          [
+            "Non-discrimination and equal protection",
+            "Every child has an equal right to protection, regardless of age, gender, disability, ethnicity, nationality, religion, socioeconomic background or any other status. STEMEOC is committed to providing an inclusive and protective environment that recognises and responds to the diverse needs and circumstances of children.",
+          ],
+          [
+            "Respect for children's views and participation",
+            "STEMEOC recognises children's right to express their views on matters affecting them. Children shall be provided with safe, accessible and age-appropriate opportunities to express their views, raise concerns and participate in decisions affecting their safety and well-being.",
           ],
         ],
       },
@@ -96,14 +107,19 @@ export const POLICY_SECTIONS: readonly PolicySection[] = [
     title: "Scope",
     sub: true,
     blocks: [
-      { p: "This policy applies to:" },
+      { p: "This policy applies to all individuals and organisations engaged in or acting on behalf of STEMEOC, including:" },
       {
         list: [
-          "STEMEOC Board of Directors",
-          "All STEMEOC staff, paid or unpaid",
-          "All volunteers (both national and international) who participate in STEMEOC activities",
-          "All contractors or consultants involved in STEMEOC activities",
+          "All members of the STEMEOC Board of Directors;",
+          "All employees and interns, whether paid or unpaid, full-time or part-time;",
+          "All volunteers, both national and international;",
+          "All contractors, consultants and external service providers;",
+          "All partner organisations and their representatives involved in STEMEOC activities; and",
+          "All visitors, sponsors and supporters who engage with children through STEMEOC activities.",
         ],
+      },
+      {
+        p: "This policy applies across all STEMEOC activities and operations, including those conducted on-site, off-site, online or in collaboration with external organisations.",
       },
     ],
   },
@@ -113,60 +129,95 @@ export const POLICY_SECTIONS: readonly PolicySection[] = [
     title: "Definitions",
     sub: true,
     blocks: [
+      { p: "For the purposes of this Child Protection Policy, the following terms and definitions shall apply:" },
       {
         defs: [
           [
             "Bullying",
-            "Bullying is the inappropriate use of power by an individual or group, with intent to injure either physically or emotionally. It is usually deliberate and repetitive. The bullying may be physical or psychological (verbal and non-verbal).",
+            "The misuse of power by an individual or group through deliberate, typically repeated behaviour that causes physical, psychological or emotional harm. Bullying may occur in physical, verbal, social or digital forms.",
           ],
-          ["Child Abuse", "Child abuse includes physical, sexual, emotional, neglect and bullying."],
+          [
+            "Child abuse",
+            "Any act or omission that causes, or has the potential to cause, harm to a child. This includes physical abuse, emotional abuse, sexual abuse, neglect, exploitation and bullying.",
+          ],
           [
             "Child exploitation",
-            "Using children for profit, labor, sexual benefit, or for other personal or financial advantage. Includes producing, obtaining or distributing child exploitation material.",
+            "The use of a child for personal, commercial, financial, sexual or other advantage at the expense of the child's rights, safety, dignity or well-being.",
           ],
-          ["Child/children", "Any human being up to the age of 18."],
+          ["Child/children", "Any person under the age of 18."],
           [
             "Contact with children",
-            "Working on an activity or in a position that involves or may involve contact with children, either under the position description or due to the nature of the work (also refer to Working with children definition).",
+            "Direct or indirect interaction with children arising from an individual's role, responsibilities or involvement in STEMEOC activities. This includes both incidental and regular contact, whether in person or through digital means.",
           ],
-          ["Emotional abuse", "Verbal or other acts towards a child which can damage a child's self-esteem or confidence."],
+          [
+            "Emotional abuse",
+            "Behaviour or treatment that causes, or has the potential to cause, harm to a child's emotional or psychological well-being. This may include intimidation, humiliation, rejection, discrimination, threats or persistent criticism.",
+          ],
           [
             "Grooming",
-            "Refers to behavior that makes it easier for an offender to procure a child for sexual activity. For example, an offender might build a relationship of trust with the child, and then seek to sexualize that relationship (for example by encouraging romantic feelings, or exposing the child to sexual concepts through pornography).",
+            "Behaviour intended to manipulate or establish trust with a child or those responsible for their care for the purpose of facilitating abuse or exploitation.",
           ],
           [
             "Harm",
-            "Any detrimental effect on a child's physical, psychological or emotional wellbeing. Harm may be caused by physical, or emotional abuse, neglect, and/or sexual abuse or exploitation whether intended or unintended.",
+            "Any adverse effect on a child's physical, psychological, emotional or social well-being, development or dignity, whether caused intentionally or unintentionally.",
           ],
           [
             "Neglect",
-            "The failure to provide a child (where they are in a position to do so) with the conditions that are culturally accepted as being essential for this development and wellbeing.",
+            "The failure of an individual responsible for a child's care or supervision to adequately meet the child's essential needs or provide appropriate protection, where they are reasonably able to do so.",
           ],
           [
-            "Online Grooming",
-            "The act of sending an electronic message to a child with the intention of procuring the recipient to engage in or submit to sexual activity with another person, including but not necessarily the sender; or of sending an electronic message with indecent content to a child.",
+            "Online grooming",
+            "Grooming conducted through digital technologies or online communication platforms for the purpose of facilitating child abuse or exploitation.",
           ],
-          ["Partner Organization", "Any organization with which STEMEOC partners with in the hosting of a STEMEOC event/activity."],
+          [
+            "Partner organisation",
+            "Any organisation that collaborates with STEMEOC in the planning, delivery, implementation or support of its programmes, projects or activities.",
+          ],
           [
             "Physical abuse",
-            "The use of physical force against a child (including hitting, shaking, punching, kicking, burning and poisoning) that causes harm to a child.",
+            "The intentional use of physical force against a child that causes, or has the potential to cause, physical harm. This includes corporal punishment.",
           ],
           [
             "Sexual abuse",
-            "Use of children for sexual benefit by an adult or older child or teenager, including using children in child pornography.",
+            "Any involvement of a child in sexually abusive or exploitative conduct. Sexual abuse may be committed by an adult or another child and may involve contact or non-contact behaviour, including through digital means.",
           ],
-          ["STEMEOC", "The organization entitled 'STEM Education Organization for Cambodia'."],
+          ["STEMEOC", "STEM Education Organization for Cambodia."],
           [
-            "STEMEOC Activities",
-            "Any activity (including festivals, meet-ups, workshops, talks, contests, seminars) organized by STEMEOC.",
+            "STEMEOC activities",
+            "All programmes, projects, events, festivals, competitions, workshops, exhibitions, outreach initiatives and other activities organised, facilitated, supported or implemented by STEMEOC, independently or in collaboration with other organisations.",
           ],
           [
-            "STEMEOC Staff",
-            "Any employee of STEMEOC including paid and unpaid, volunteers (national and international) and contractors.",
+            "STEMEOC personnel",
+            "All members of the Board of Directors, employees, interns, volunteers, consultants and contractors engaged by STEMEOC, whether paid or unpaid.",
           ],
           [
             "Working with children",
-            "Working with children means being engaged in an activity with a child where the contact would reasonably be expected as a normal part of the activity and the contact is not incidental to the activity. Working includes volunteering or other unpaid works (also refer to Contact with children definition).",
+            "Undertaking a role or activity in which interaction with children is a reasonably foreseeable and substantive part of the individual's duties or responsibilities, rather than merely incidental contact.",
+          ],
+          [
+            "Child protection",
+            "The measures and actions undertaken to prevent and respond to abuse, neglect, exploitation and other forms of harm against children.",
+          ],
+          [
+            "Child safeguarding",
+            "The organisational policies, practices and responsibilities aimed at ensuring that personnel, operations and activities do not expose children to harm.",
+          ],
+          [
+            "Child protection concern",
+            "Any observation, disclosure, allegation, suspicion or information indicating that a child has experienced, is experiencing or may be at risk of harm.",
+          ],
+          [
+            "Child sexual abuse material (CSAM)",
+            "Any material depicting or documenting the sexual abuse or exploitation of a child, regardless of its format or medium.",
+          ],
+          [
+            "Disclosure",
+            "The communication of information by a child or another individual indicating that a child has experienced or may be at risk of abuse, neglect, exploitation or harm.",
+          ],
+          ["Child-on-child abuse", "Abuse, exploitation or other harmful behaviour committed by one child against another child."],
+          [
+            "Digital safeguarding",
+            "Measures undertaken to protect children from harm arising from the use of digital technologies, online platforms and electronic communications.",
           ],
         ],
       },
@@ -175,22 +226,29 @@ export const POLICY_SECTIONS: readonly PolicySection[] = [
   {
     id: "legislation",
     num: "1.6",
-    title: "Governing Legislation",
+    title: "International Legal and Policy Framework",
     sub: true,
     blocks: [
-      { p: "STEMEOC's Child Protection Policy is compliant with international primary child protection legislation as expressed in the:" },
+      {
+        p: "STEMEOC's Child Protection Policy is informed by internationally recognised child rights principles and child safeguarding standards. STEMEOC is committed to upholding the principles and relevant provisions of the following international instruments and frameworks:",
+      },
       {
         list: [
-          "United Nations Convention on the Rights of the Child (Cambodia acceded 1992)",
-          "Resolution adopted by the General Assembly; Guidelines for the Alternative Care of Children [on the report of the Third Committee (A/64/434)] 64/142",
+          "United Nations Convention on the Rights of the Child (1989), to which Cambodia acceded on 15 October 1992.",
+          "Optional Protocol to the Convention on the Rights of the Child on the Sale of Children, Child Prostitution and Child Pornography (2000).",
+          "United Nations Guidelines for the Alternative Care of Children, adopted by the General Assembly under Resolution A/RES/64/142 on 18 December 2009, where applicable to STEMEOC's activities.",
+          "International Child Safeguarding Standards developed by Keeping Children Safe.",
         ],
+      },
+      {
+        p: "STEMEOC is further committed to complying with applicable Cambodian laws and regulations relating to children's rights, protection and welfare.",
       },
     ],
   },
   {
     id: "responsibilities",
     num: "2",
-    title: "Responsibilities and procedures",
+    title: "Responsibilities and Procedures",
     blocks: [],
   },
   {
@@ -200,49 +258,109 @@ export const POLICY_SECTIONS: readonly PolicySection[] = [
     sub: true,
     blocks: [
       {
-        p: "STEMEOC takes seriously our responsibility to promote child safe practices. STEMEOC will not knowingly permit any person to be employed or engaged as a volunteer if they have been identified as a risk to children.",
+        p: "STEMEOC recognises its responsibility to promote child-safe practices through effective recruitment, screening and selection procedures. STEMEOC shall not knowingly employ or engage any individual who poses an unacceptable risk to the safety and well-being of children. Child protection considerations shall be incorporated into all stages of the recruitment and selection process, including the advertising of positions, assessment of candidates, appointment and induction of personnel.",
       },
       {
-        p: "All job advertisements for STEMEOC will include the following message: 'STEMEOC is child safe and will ask all applicants to undergo our child safe recruitment procedures and sign our Child Protection Policy. All staff and volunteers working for STEMEOC must sign and agree to conform to the Child Protection Policy and Code of Conduct as a condition of employment/engagement with the organization.'",
+        p: "All STEMEOC recruitment advertisements shall include the following statement: “STEMEOC is committed to safeguarding children and maintaining a child-safe environment. All successful applicants are required to undergo appropriate child-safe recruitment and screening procedures and agree to comply with STEMEOC's Child Protection Policy and Code of Conduct as a condition of their employment or engagement with the organisation.”",
       },
-      { p: "In addition:" },
+      { p: "The following requirements shall apply during recruitment and screening:" },
       {
-        list: [
-          "Applicants are required to provide documentation to prove their true identity. No candidate under the legal working age of 18 will be employed.",
-          "For any roles that have contact with children, recruitment interviews will include behavioral-based interview questions.",
-          "At least two verbal reference checks with referees will be conducted. Verbal referees cannot include partners, spouse, parents and/or other relatives. Referees will be asked whether they hold any concerns about the applicant, or if complaints were made about the applicant, in connection with working or having contact with children.",
-          "All staff and volunteers are required to immediately disclose all charges, convictions and any other outcomes of an offence which occurred before or occurs during their association with STEMEOC that relate to child exploitation and abuse.",
-          "New STEMEOC personnel may be required to provide an appropriate current police check (criminal record check).",
+        defs: [
+          [
+            "Identity and eligibility verification",
+            "Applicants are required to provide valid documentation verifying their identity, age and, where applicable, relevant qualifications. All employees must be at least 18 years of age, in accordance with STEMEOC's internal recruitment requirements.",
+          ],
+          [
+            "Recruitment interviews",
+            "Recruitment interviews shall incorporate child protection considerations. For roles involving contact with children, interviews shall include behavioural and scenario-based questions to assess the applicant's understanding of child protection, professional boundaries and suitability to work with children.",
+          ],
+          [
+            "Reference checks",
+            "At least two independent reference checks shall be conducted and documented. Wherever possible, referees should include current or former employers, supervisors or other individuals able to assess the applicant's professional conduct. Family members, spouses and partners shall not be accepted as referees. Referees shall be asked about the applicant's suitability to work with children and whether any child protection concerns, complaints or relevant disciplinary matters have arisen during their previous employment or engagement.",
+          ],
+          [
+            "Disclosure of offences and safeguarding concerns",
+            "All STEMEOC personnel are required to disclose relevant criminal charges, convictions, investigations and disciplinary findings relating to child abuse, neglect, exploitation or other conduct that may affect their suitability to work with children, subject to applicable legal requirements. This obligation applies both prior to and throughout their employment or engagement with STEMEOC. Any relevant matters arising during their engagement must be disclosed immediately.",
+          ],
+          [
+            "Criminal record checks",
+            "Personnel whose roles involve direct or regular contact with children, positions of trust, or access to sensitive information concerning children shall be required to provide an appropriate and current criminal record check, where legally and practically available. Additional background checks may be required depending on the nature of the role and its associated child protection risks. Where criminal record checks cannot be obtained, alternative screening measures and appropriate safeguards shall be implemented and documented. Unsupervised access to children shall not be permitted while required screening remains incomplete.",
+          ],
+          [
+            "Assessment of suitability",
+            "Any concerns or discrepancies identified during the recruitment and screening process shall be assessed and addressed before an appointment is confirmed. STEMEOC reserves the right to decline an applicant where an unacceptable child protection risk has been identified.",
+          ],
+          [
+            "Policy acknowledgement and induction",
+            "All successful applicants shall be informed of their obligations under STEMEOC's Child Protection Policy and Code of Conduct. They shall be required to read, understand and sign the relevant documents, including the STEMEOC Policy Commitment Statement, prior to commencing their duties. All newly appointed personnel shall receive appropriate child protection induction and training before undertaking activities involving children.",
+          ],
+          [
+            "Confidentiality and record-keeping",
+            "All recruitment and screening information shall be treated confidentially, securely maintained and accessible only to authorised personnel in accordance with applicable legal requirements.",
+          ],
         ],
-      },
-      {
-        p: "All successful candidates and existing representatives will be clearly informed of their contractual requirement to comply with this policy, and are required to sign and comply with STEMEOC's Child Protection Policy and Code of Conduct prior to commencing work.",
       },
     ],
   },
   {
     id: "training",
     num: "2.2",
-    title: "Training",
+    title: "Child Protection Awareness and Training",
     sub: true,
     blocks: [
       {
-        p: "STEMEOC understands its responsibility to inform its staff and volunteers of its Child Protection Policy and Code of Conduct, including the Child Protection Reporting Process. All existing staff will be provided an awareness session on this policy and informed of any updates upon the review of this policy. All newly recruited staff and volunteers will be provided an awareness session of the details of this policy and informed of the details of our Code of Conduct. The Policy will be posted on our website and will be accessible by all.",
+        p: "STEMEOC recognises its responsibility to ensure that all personnel are aware of, understand and comply with its Child Protection Policy, Code of Conduct and Child Protection Reporting Procedures.",
+      },
+      {
+        p: "All existing personnel shall receive regular child protection awareness and refresher training. Any amendments to the policy or its associated procedures shall be communicated promptly to all relevant personnel.",
+      },
+      {
+        p: "All newly recruited personnel, including volunteers, shall receive child protection awareness training as part of their induction and prior to undertaking activities involving children. Training and awareness sessions shall cover, at a minimum:",
+      },
+      {
+        list: [
+          "The principles and requirements of STEMEOC's Child Protection Policy;",
+          "Expected standards of behaviour and professional conduct;",
+          "The identification of child protection risks and indicators of abuse, neglect and exploitation;",
+          "Individual roles and responsibilities in preventing and responding to child protection concerns; and",
+          "Procedures for reporting and responding to child protection concerns.",
+        ],
+      },
+      {
+        p: "The level and frequency of training shall be appropriate to the nature of each individual's role, responsibilities and degree of contact with children. STEMEOC shall maintain records of participation in child protection training and awareness sessions.",
+      },
+      {
+        p: "The Child Protection Policy shall be publicly available on STEMEOC's website and made accessible to personnel, children, parents, guardians, partner organisations and other relevant stakeholders. Where appropriate, key information shall be communicated in accessible, age-appropriate and locally relevant formats.",
       },
     ],
   },
   {
     id: "review",
     num: "2.3",
-    title: "Policy Review",
+    title: "Policy Review and Oversight",
     sub: true,
     blocks: [
       {
-        p: "STEMEOC understands the need for regular review of this policy and Code of Conduct and child protection reporting processes. A nominated STEMEOC representative (a member of Senior Management of STEMEOC) will undergo training periodically to ensure they are capable and competent to conduct these reviews thoroughly along with complaint handling and the reporting processes, to ensure alignment with changes in laws, policies and practices.",
+        p: "STEMEOC recognises the importance of regularly reviewing its Child Protection Policy, Code of Conduct and associated reporting procedures to ensure their continued relevance, effectiveness and alignment with applicable laws, regulations and recognised child safeguarding standards.",
       },
       {
-        p: "This Child Protection Policy and the associated Code of Conduct shall be reviewed every two years by the aforementioned nominated STEMEOC representative. Only authorized personnel with approval from the aforementioned nominated STEMEOC representative can make changes to the policy or decisions regarding child protection. The policy will be reviewed and approved by the Senior Management of STEMEOC.",
+        p: "A designated member of STEMEOC's Senior Management shall be appointed to oversee the implementation, monitoring and review of this policy. The designated representative shall undertake periodic specialised training to maintain the knowledge and competencies necessary to fulfil their responsibilities, including policy review, risk management, complaint handling and child protection reporting.",
       },
+      {
+        p: "The Child Protection Policy, Code of Conduct and associated reporting procedures shall be formally reviewed at least once every two years. An earlier review may be undertaken in response to:",
+      },
+      {
+        list: [
+          "Changes in applicable laws, regulations or child safeguarding standards;",
+          "Significant changes to STEMEOC's organisational structure, activities or operations;",
+          "Child protection incidents or concerns that identify gaps in existing policies or procedures; or",
+          "Recommendations arising from internal or external assessments.",
+        ],
+      },
+      {
+        p: "Any proposed amendments to the policy shall be developed in consultation with the designated representative and relevant personnel. All amendments shall be subject to formal review and approval by the Board of Directors, in consultation with Senior Management.",
+      },
+      { p: "Approved amendments shall be documented and communicated promptly to all relevant personnel and stakeholders." },
     ],
   },
   {
@@ -252,54 +370,85 @@ export const POLICY_SECTIONS: readonly PolicySection[] = [
     sub: true,
     blocks: [
       {
-        p: "Everyone who works with and engages with STEMEOC has a responsibility to ensure that children are protected. The responsibilities detailed below form our Code of Conduct and these responsibilities are mandatory for those who fall within the scope of the policy.",
+        p: "All individuals and organisations falling within the scope of this Child Protection Policy have a responsibility to protect children from abuse, neglect, exploitation and other forms of harm. The standards of behaviour set out below constitute STEMEOC's Child Protection Code of Conduct and are mandatory for all individuals to whom this policy applies.",
       },
       {
-        p: "STEMEOC does not dictate the belief and value system by which STEMEOC staff and volunteers conduct their personal lives. However, actions taken by them out of working hours that are seen to contradict this policy will be considered a violation of this policy. STEMEOC staff and volunteers are required to bear in mind the principles of this Child Protection Policy and heighten their awareness of how their behaviors may be perceived both at work and outside work.",
+        p: "STEMEOC respects the personal beliefs, values and private lives of its personnel. However, conduct outside working hours, including online conduct, that compromises the safety or well-being of children, breaches this policy or raises concerns regarding an individual's suitability to work with children may constitute grounds for disciplinary or other appropriate action.",
       },
       {
-        p: "The following is a list of acceptable behaviors provided as a guide to all STEMEOC staff and volunteers. These guidelines represent a minimum standard. All STEMEOC staff and volunteers will:",
+        p: "All personnel are expected to exercise sound judgement, maintain appropriate professional boundaries and remain aware of the impact of their behaviour on children. The following provisions represent the minimum standards of conduct required by STEMEOC.",
       },
+      { h: "Required Conduct" },
+      { p: "All STEMEOC personnel shall:" },
       {
         list: [
-          "Treat all children with respect regardless of distinguishing factors such as age, race, religion, sexuality, disability or other status",
-          "Not behave towards children in any manner, physical or verbal, which is, or can be construed as inappropriate, harassing, abusive, provocative, demeaning or culturally inappropriate",
-          "Not engage in any form of sexual activity or services, including paying for sexual services",
-          "Wherever possible, ensure that another adult is present when working in the proximity of children",
-          "While performing work duties, never invite unaccompanied children into their home, unless they are at immediate risk or harm",
-          "While performing work duties (for example, when accompanying children on a trip), never sleep close to unsupervised children unless absolutely necessary",
-          "Use any communications or recording technology or social media appropriately, and never to exploit, harass or put children at risk, or to access child pornography via any medium or from any source",
-          "Communicate information regarding STEMEOC activities with children only through official mechanisms. This includes STEMEOC email addresses/social media accounts/phones or via STEMEOC social media platforms. In the case of a Closed Facebook Group where the use of personal profiles cannot be avoided then all care will be taken to abide by this policy.",
-          "Refrain from sharing personal contact details/social media profiles with children participating in STEMEOC activities, or asking for such details from said children. Special exception is made for the case of a Closed Facebook Group where the use of personal profiles cannot be avoided then all care will be taken to abide by this policy.",
-          "Not employ physical force or punishment on children",
-          "Not use children for labor which places them at risk of injury or affects their development",
-          "Respect national laws and policies relating to children",
-          "Report any concern or allegation of child abuse or policy non-compliance as swiftly as possible and as set down in relevant procedures detailed within this document",
-          "Disclose or report any charge, or conviction relating to a crime or offence against children",
-          "Be aware of behavior and avoid any actions/behaviors that would be seen as child abuse",
-          "Take seriously any complaint of child abuse, from whatever source and report any known breach of this code or of the Child Protection Policy, or any concerns relating to the safety of children to STEMEOC",
-          "Refrain from any behavior that could be considered a form of 'grooming' including 'online grooming'",
-          "Respect privacy for children when taking photos or using children's images, including obtaining consent from child, parent or guardian",
-          "When planning a STEMEOC activity, dedicate time and attention to planning for the protection of all children participating in said activity by completing a risk assessment form",
+          "Treat all children with dignity, fairness and respect, regardless of their age, gender, ethnicity, religion, nationality, disability, sexual orientation, socioeconomic background or other status;",
+          "Prioritise the safety, well-being and best interests of children in all decisions and activities affecting them;",
+          "Maintain appropriate professional boundaries in all interactions with children, both in person and online;",
+          "Ensure that interactions with children take place in open, observable and appropriately supervised environments. Wherever reasonably practicable, another authorised adult shall be present when working directly with children;",
+          "Use communication technologies, recording devices and social media responsibly and in accordance with this policy;",
+          "Communicate with children regarding STEMEOC activities through authorised organisational communication channels;",
+          "Respect children's privacy, dignity and personal information, including when taking photographs, recording videos or publishing images. Appropriate consent shall be obtained from the child and their parent or legal guardian;",
+          "Comply with applicable national laws and regulations relating to children's rights, protection and welfare;",
+          "Take all child protection concerns, complaints, allegations and disclosures seriously, regardless of their source;",
+          "Promptly report any suspected or actual child abuse, exploitation, safeguarding concern or breach of this policy in accordance with STEMEOC's Child Protection Reporting Procedures;",
+          "Disclose relevant criminal charges, convictions, investigations or disciplinary findings that may affect their suitability to work with children, in accordance with this policy and applicable legal requirements;",
+          "Cooperate with authorised child protection assessments, investigations and reporting processes while maintaining appropriate confidentiality; and",
+          "Incorporate child protection considerations into the planning, implementation and evaluation of STEMEOC activities, including completing the required child protection risk assessment prior to the commencement of activities.",
         ],
+      },
+      { h: "Prohibited Conduct" },
+      { p: "STEMEOC personnel shall not:" },
+      {
+        list: [
+          "Engage in any form of physical, verbal, emotional or other behaviour towards children that is abusive, discriminatory, intimidating, harassing, degrading, humiliating or otherwise inappropriate;",
+          "Engage in any form of sexual abuse, sexual exploitation or inappropriate sexual conduct involving children;",
+          "Engage in grooming or online grooming;",
+          "Develop relationships with children that constitute an abuse of trust, authority or professional boundaries;",
+          "Engage in unnecessary, inappropriate or unauthorised physical contact with children;",
+          "Use corporal punishment, physical force or other degrading or harmful disciplinary measures against children, except where minimum reasonable intervention is immediately necessary to prevent serious harm;",
+          "Arrange unauthorised private meetings with children or knowingly place themselves in isolated or unobservable situations with children;",
+          "Invite unaccompanied children into private residences in connection with their STEMEOC responsibilities. Exceptions shall only be permitted in exceptional circumstances where immediate protective action is necessary, and must be reported promptly;",
+          "Share sleeping accommodation with children during STEMEOC trips or overnight activities, except where expressly authorised under an approved safeguarding arrangement;",
+          "Use personal communication channels or social media accounts to establish or maintain unauthorised private communication with children participating in STEMEOC activities;",
+          "Request or exchange children's personal contact details or social media information for purposes unrelated to authorised STEMEOC activities;",
+          "Use digital technologies, communication platforms or recording devices to abuse, exploit, harass or otherwise place children at risk;",
+          "Access, possess, produce, distribute or share child sexual abuse material;",
+          "Exploit children for labour, financial gain, personal benefit or any other purpose that compromises their rights, education, safety or development;",
+          "Photograph, record or distribute images or personal information of children without the required authorisation and consent;",
+          "Conceal, disregard or deliberately fail to report child protection concerns or breaches of this policy;",
+          "Subject any child or individual who raises a child protection concern in good faith to intimidation, discrimination, retaliation or victimisation; or",
+          "Engage in any other conduct that compromises the safety, dignity, rights or well-being of children.",
+        ],
+      },
+      {
+        p: "Any suspected breach of this Code of Conduct shall be reported and addressed in accordance with STEMEOC's Child Protection Reporting Procedures. Confirmed breaches may result in disciplinary action, termination of employment or engagement, and referral to the relevant authorities, where appropriate.",
       },
     ],
   },
   {
     id: "images",
     num: "2.5",
-    title: "Use of child images and video",
+    title: "Use of Children's Images and Video Recording",
     sub: true,
     blocks: [
-      { p: "STEMEOC will at all times portray children in a respectful, appropriate and consensual way." },
+      {
+        p: "STEMEOC is committed to ensuring that children are portrayed in a dignified, respectful and appropriate manner across all forms of media and organisational communications. The collection, use, storage and publication of children's images and video recordings shall respect their rights, privacy, safety and well-being.",
+      },
+      { p: "The following requirements shall apply:" },
       {
         list: [
-          "A child will always be portrayed in a dignified and respectful manner and not in a vulnerable or submissive manner. Children should not be in a pose that could be seen as sexually suggestive.",
-          "Images will be an honest representation of the context and content.",
-          "Before photographing or filming a child for work related purposes, STEMEOC staff will assess and comply with local traditions or restrictions on reproducing personal images.",
-          "When sending images electronically, file labels will not reveal identifying information about a child.",
-          "Only authorized personnel, with approval from STEMEOC Senior Management (including the Deputy Director, the Vice Chairperson, or the nominated STEMEOC representative for Child Protection) have permission to take photos and/or post on social media/website.",
-          "Images taken at STEMEOC activities will only be used for the promotion of STEMEOC activities and only on official websites and social media associated with our organization.",
+          "Children shall always be portrayed in a dignified and respectful manner. Images and video recordings must not portray children in a degrading, exploitative, inappropriate or unnecessarily vulnerable manner.",
+          "All images, video recordings and accompanying descriptions shall provide an accurate and honest representation of the child, activity and context.",
+          "Prior to photographing or filming a child, personnel shall respect relevant cultural traditions, sensitivities and restrictions concerning the capture and reproduction of personal images, provided these are consistent with children's rights and best interests.",
+          "Appropriate informed consent shall be obtained from the child's parent or legal guardian, together with the child's age-appropriate assent. Children shall have the right to decline being photographed or filmed without discrimination or disadvantage.",
+          "Images, video recordings, file names, captions and associated metadata shall not unnecessarily disclose personal or identifying information that may compromise a child's privacy or safety.",
+          "Only authorised personnel, with approval from STEMEOC's Senior Management or designated Child Protection Focal Point, shall be permitted to photograph, film or publish images of children in connection with STEMEOC activities.",
+          "Images and video recordings collected during STEMEOC activities shall only be used for authorised organisational purposes, including programme promotion, educational resources, organisational reporting and documentation, consistent with the consent obtained.",
+          "Images and video recordings shall only be published through official STEMEOC communication channels or other platforms expressly authorised by STEMEOC. Personnel shall not use such material for personal purposes or publish it on personal social media accounts without appropriate authorisation and consent.",
+          "All images and video recordings shall be securely stored, with access restricted to authorised personnel. Unauthorised copying, distribution or transfer to third parties is prohibited.",
+          "Requests from children, parents or legal guardians to withdraw consent or remove published images shall be respected and acted upon wherever reasonably practicable.",
+          "External photographers, videographers, media representatives and partner organisations shall comply with STEMEOC's child protection requirements when capturing, using or publishing images of children in connection with STEMEOC activities.",
         ],
       },
     ],
@@ -307,72 +456,169 @@ export const POLICY_SECTIONS: readonly PolicySection[] = [
   {
     id: "reporting",
     num: "2.6",
-    title: "Incident Reporting",
+    title: "Reporting and Responding to Child Protection Concerns",
     sub: true,
     blocks: [
       {
-        p: "In the event of any incidents, comments, suspicions or concerns, the case must be immediately reported to the Deputy Director of STEMEOC, or the Governing Board Chair. All concerns, allegations of abuse must be reported within 24 hrs or as soon as practically possible. When there is a reasonable belief that harm to children occurred, or could occur, a report is mandatory and failure to do so is considered a violation of this policy.",
+        p: "STEMEOC is committed to ensuring that all child protection concerns, suspicions, disclosures, allegations and breaches of this policy are taken seriously and responded to promptly, appropriately and confidentially. The safety, well-being and best interests of the child shall be the primary consideration throughout the reporting and response process.",
+      },
+      { h: "Reporting obligations" },
+      {
+        p: "All STEMEOC personnel have a mandatory obligation under this policy to report any actual or suspected child abuse, neglect, exploitation, risk of harm or breach of the Child Protection Policy or Code of Conduct.",
       },
       {
-        p: "All cases of abuse will be investigated thoroughly. When responding to concerns or allegations of harm or abuse, the ultimate guiding principle will be the best interests and well-being of the child or children involved.",
+        p: "Concerns shall be reported immediately to the designated Child Protection Focal Point or, where appropriate, the Chairperson of the Board of Directors. All concerns must be reported within 24 hours of becoming known or, where exceptional circumstances prevent this, as soon as reasonably practicable.",
+      },
+      { p: "Where a child is at immediate risk of harm, appropriate protective action and emergency referrals shall be undertaken without delay." },
+      {
+        p: "Personnel are not required to establish proof of abuse or harm before making a report. Any reasonable suspicion, concern or disclosure shall be sufficient grounds for reporting. Failure to report a known or reasonably suspected child protection concern constitutes a breach of this policy.",
       },
       {
-        p: "A child reporting concerns or claiming to be the subject of abuse will be protected, taken seriously and treated with respect. He or she will be reassured that they are not to blame. He or she will never be treated with disbelief or in a manner that might cause shame or embarrassment. STEMEOC will immediately remove a child from an abusive environment, seek medical treatment for any injuries and make any necessary further referrals.",
+        p: "Where a concern involves the designated Child Protection Focal Point, the report shall be made directly to the Chairperson of the Board of Directors. Where a concern involves the Chairperson, the report shall be directed to another independent member of the Board of Directors. Individuals shall not be involved in the assessment or management of complaints in which they have a conflict of interest.",
       },
+      { p: "Internal reporting requirements shall not prevent or delay reporting to relevant external authorities where necessary or legally required." },
+      { h: "Receiving a disclosure from a child" },
       {
-        p: "All STEMEOC staff and volunteers will be made aware of the Child Protection Reporting Process (Annex 2 of the full policy). An investigation and a confidential report will be made in response to an allegation or concern, and in compliance with this Policy or within the context of country legislation.",
+        p: "Any child who raises a concern or discloses an experience of abuse, neglect, exploitation or harm shall be taken seriously and treated with dignity, sensitivity and respect.",
       },
-      {
-        p: "The Child Protection Representative will be responsible for the dissemination and investigation of all initial complaints, and with the assistance of the Senior Management, and the Board of Directors, will make an assessment on the allegation, and take appropriate action which can range from no-action, behavioral management, counseling, referring the complaint to local law enforcement/police and dismissal. An incident report form is included at Annex 1 of the full policy.",
-      },
-    ],
-  },
-  {
-    id: "response",
-    num: "2.7",
-    title: "Response",
-    sub: true,
-    blocks: [
-      { p: "Here are some guidelines for STEMEOC staff and volunteers on how best to respond if a child tells them they have been harmed." },
+      { p: "When receiving a disclosure from a child, STEMEOC personnel shall:" },
       {
         list: [
-          "Try and keep calm and give the child your attention",
-          "Let the child take his or her time",
-          "Reassure the child that it is the right thing to tell",
-          "Let the child use his or her own words to tell",
-          "Don't make promises you can't keep",
-          "Listen carefully and take note of any details",
-          "Let the child know what you will do next",
-          "Don't confront the person who has allegedly harmed the child (this can put yourself and the child in danger)",
+          "Remain calm, listen attentively and allow the child to communicate at their own pace;",
+          "Reassure the child that they have done the right thing by speaking up and that they are not to blame;",
+          "Avoid expressing disbelief, judgement or blame;",
+          "Refrain from asking leading questions, conducting interviews or independently investigating the allegation;",
+          "Avoid making promises of absolute confidentiality and explain, in an age-appropriate manner, that information may need to be shared with individuals responsible for protecting them;",
+          "Accurately document the disclosure, using the child's own words wherever possible; and",
+          "Report the matter immediately in accordance with the procedures established under this policy.",
         ],
       },
+      { h: "Immediate protective measures" },
+      {
+        p: "Upon receiving a child protection concern, STEMEOC shall take appropriate and timely measures to safeguard the child and prevent further harm. Depending on the nature and severity of the concern, these measures may include:",
+      },
+      {
+        list: [
+          "Facilitating the child's removal from an unsafe situation where it is safe and lawful to do so;",
+          "Arranging access to appropriate medical care, psychological support or other specialist services;",
+          "Restricting or suspending the alleged perpetrator's access to children pending further assessment;",
+          "Informing the child's parent or legal guardian, provided that doing so does not place the child at further risk; and",
+          "Referring the matter to relevant child protection services, law enforcement agencies or other competent authorities, where appropriate or legally required.",
+        ],
+      },
+      {
+        p: "Protective measures shall be guided by the best interests of the child and shall not be contingent upon the completion of an investigation.",
+      },
+      { h: "Assessment and management of child protection concerns" },
+      {
+        p: "The designated Child Protection Focal Point shall be responsible for receiving, documenting, coordinating and monitoring the response to child protection concerns, in consultation with Senior Management and the Board of Directors, as appropriate.",
+      },
+      {
+        p: "All reported concerns shall be subject to an initial assessment to determine the nature and severity of the concern, any immediate risks to children, and the appropriate course of action.",
+      },
+      {
+        p: "STEMEOC shall undertake internal investigations into alleged breaches of its Child Protection Policy and Code of Conduct where appropriate. Suspected criminal offences shall be referred to the competent authorities in accordance with applicable legal requirements. Internal investigations shall not interfere with or compromise investigations undertaken by external authorities.",
+      },
+      {
+        p: "Any assessment or investigation shall be conducted impartially, confidentially and in accordance with applicable laws and principles of procedural fairness. Depending on the findings and circumstances of the case, appropriate action may include:",
+      },
+      {
+        list: [
+          "Additional supervision, training or corrective measures;",
+          "Formal disciplinary action;",
+          "Suspension or restriction of duties involving contact with children;",
+          "Termination of employment, contractual arrangements or volunteer engagement;",
+          "Referral to relevant authorities or specialist child protection services; or",
+          "Closure of the case where no further action is warranted, with the reasons for closure appropriately documented.",
+        ],
+      },
+      { h: "Confidentiality and record-keeping" },
+      {
+        p: "All child protection concerns, reports, assessments, decisions and actions taken shall be accurately documented and securely maintained.",
+      },
+      {
+        p: "Information relating to child protection cases shall be shared strictly on a need-to-know basis, subject to applicable legal and reporting obligations. The privacy and dignity of the child and other individuals involved shall be respected throughout the process.",
+      },
+      { h: "Protection against retaliation" },
+      {
+        p: "STEMEOC shall not tolerate intimidation, discrimination, victimisation or retaliation against any child or individual who raises a child protection concern, makes a report in good faith or participates in a child protection assessment or investigation.",
+      },
+      { p: "Any act of retaliation shall constitute a breach of this policy and may result in disciplinary action." },
+      { h: "Reporting procedures and accessibility" },
+      {
+        p: "All STEMEOC personnel shall be informed of the Child Protection Reporting Procedures through induction, training and regular awareness sessions.",
+      },
+      {
+        p: "Reporting mechanisms shall also be made accessible to children, parents, legal guardians, partner organisations and other relevant stakeholders. Children shall be provided with safe, accessible and age-appropriate means of raising concerns.",
+      },
+      { p: "The STEMEOC Child Protection Reporting Process is detailed in Annex 2 of the full policy." },
     ],
   },
   {
     id: "risk",
-    num: "2.8",
-    title: "Risk Review",
+    num: "2.7",
+    title: "Child Protection Risk Assessment and Management",
     sub: true,
     blocks: [
       {
-        p: "STEMEOC recognizes and understands that STEMEOC activities may place participating children at risk of harm. STEMEOC is committed to reviewing these risks in the planning, and during the activities. For each existing and new activity, an official step of the planning process will be to list the possible risks that may cause harm and identifying and taking steps to reduce or remove these risks. The planning process of each activity will require formulation of a list of the child protection risks involved to enable identification of high risk activities.",
+        p: "STEMEOC recognises that its activities and operations may expose children to potential risks of harm. STEMEOC is committed to proactively identifying, assessing, mitigating and monitoring these risks throughout the planning, implementation and evaluation of its activities.",
       },
       {
-        p: "Following each STEMEOC activity we will include an opportunity for comment on the topic of Child Protection in our Feedback Survey. We will review the feedback and take action when appropriate.",
+        p: "A child protection risk assessment shall form a mandatory part of the planning process for all new and existing STEMEOC activities. The assessment shall include:",
+      },
+      {
+        list: [
+          "Identification of potential child protection risks associated with the nature, location and delivery of the activity;",
+          "Assessment of the likelihood and severity of each identified risk;",
+          "Identification and implementation of appropriate measures to eliminate or minimise risks;",
+          "Allocation of responsibilities for implementing and monitoring risk mitigation measures; and",
+          "Assessment of any remaining risks following the implementation of mitigation measures.",
+        ],
+      },
+      {
+        p: "All child protection risk assessments shall be documented and reviewed by the appropriate authorised personnel prior to the commencement of an activity. Activities presenting unacceptable risks to children shall not proceed until adequate protective measures are in place.",
+      },
+      {
+        p: "Child protection risks shall continue to be monitored throughout the implementation of each activity. Where new or unforeseen risks are identified, appropriate protective measures shall be taken promptly, including modifying, suspending or discontinuing the activity where necessary.",
+      },
+      {
+        p: "Following each STEMEOC activity, opportunities shall be provided for children, parents, personnel and other relevant stakeholders to provide feedback on child protection and safety. Feedback mechanisms shall be accessible, age-appropriate and, where possible, confidential.",
+      },
+      {
+        p: "All relevant feedback shall be reviewed and used to inform improvements to future activities, risk assessments and organisational safeguarding practices. Any feedback indicating a child protection concern shall be addressed in accordance with STEMEOC's Child Protection Reporting Procedures.",
       },
     ],
   },
   {
     id: "breach",
-    num: "2.9",
-    title: "Breach/Violation of this Child Protection Policy",
+    num: "2.8",
+    title: "Breaches and Non-Compliance",
     sub: true,
     blocks: [
       {
-        p: "All STEMEOC staff, paid or unpaid, and including volunteers and contractors, are bound by STEMEOC's Child Protection Policy and Code of Conduct. It is intended that this policy will set a minimum standard for all STEMEOC staff and their commitment will be evidenced through signing this policy.",
+        p: "Compliance with STEMEOC's Child Protection Policy and Code of Conduct is mandatory for all individuals and organisations falling within the scope of this policy. These documents establish the minimum standards of conduct required by STEMEOC. All personnel shall formally acknowledge their commitment to these standards by signing the STEMEOC Policy Commitment Statement.",
       },
       {
-        p: "STEMEOC staff and volunteers can be suspended or transferred to other duties if they are under investigation, or dismissed if it is found out that they have breached the Child Protection Policy/Code of Conduct.",
+        p: "Any suspected or alleged breach of this policy or the Code of Conduct shall be reported, assessed and addressed in accordance with STEMEOC's Child Protection Reporting Procedures.",
+      },
+      {
+        p: "Where an individual is subject to a child protection investigation, STEMEOC may implement precautionary measures to protect children and preserve the integrity of the investigation. These measures may include temporary suspension, reassignment of duties or restrictions on contact with children. Such measures shall not constitute a presumption of guilt.",
+      },
+      {
+        p: "Confirmed breaches of this policy or the Code of Conduct may result in disciplinary or other appropriate action, depending on the nature and severity of the breach. Such action may include:",
+      },
+      {
+        list: [
+          "Formal warnings;",
+          "Mandatory corrective measures, additional training or increased supervision;",
+          "Suspension or reassignment of duties;",
+          "Termination of employment, volunteer engagement or contractual arrangements;",
+          "Termination of partnerships or other organisational relationships; and",
+          "Referral to relevant authorities, where appropriate or legally required.",
+        ],
+      },
+      {
+        p: "All decisions concerning breaches and non-compliance shall be appropriately documented and made in accordance with applicable laws, organisational procedures and principles of procedural fairness. The safety, well-being and best interests of children shall remain the primary consideration throughout the process.",
       },
     ],
   },
@@ -382,7 +628,30 @@ export const POLICY_SECTIONS: readonly PolicySection[] = [
     title: "Child Protection Code of Conduct",
     blocks: [
       {
-        p: "Every staff member and volunteer signs the Code of Conduct before working with STEMEOC. It repeats the commitments in section 2.4 and 2.5. The signing form, Statement of Compliance, incident report form, reporting process and risk assessment form are in the full policy PDF.",
+        p: "Every STEMEOC staff member, volunteer and contractor signs the Child Protection Code of Conduct before working with STEMEOC. It repeats the Required and Prohibited Conduct in section 2.4 and the image rules in section 2.5, and ends with a signed declaration of commitment.",
+      },
+      {
+        p: "The signing form, the incident report form (Annex 1), the reporting process (Annex 2) and the risk assessment form (Annex 3) are in the full policy PDF.",
+      },
+    ],
+  },
+  {
+    id: "revisions",
+    num: "4",
+    title: "Revision History",
+    blocks: [
+      {
+        defs: [
+          ["June 2018 · v1.0", "Original."],
+          ["August 2019 · v2.0", "Update to reflect needs and feasible practices (Introduction, Recruitment Procedures, Conduct, Code of Conduct)."],
+          ["November 2021 · v3.0", "Updated signatures."],
+          ["January 2023 · v3.1", "Updated signatures."],
+          ["August 2024 · v3.2", "Updated signatures."],
+          [
+            "December 2026 · v4.0",
+            "Comprehensive revision of the Child Protection Policy, including strengthened safeguarding standards, procedures, organisational responsibilities and accountability mechanisms (all sections and relevant annexes).",
+          ],
+        ],
       },
     ],
   },

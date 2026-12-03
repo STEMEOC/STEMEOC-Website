@@ -52,7 +52,7 @@ export function ProgramLanding({
         <Reveal>
           <p className={`text-sm font-semibold md:text-base ${accent.text}`}>{f.aboutEvent}</p>
           <h2 className="mt-2 font-display text-3xl font-bold md:text-4xl">{page.whatIsTitle}</h2>
-          <p className="mt-6 text-base leading-relaxed md:text-justify md:text-lg">{page.whatIs}</p>
+          <p className="mt-6 whitespace-pre-line text-base leading-relaxed md:text-lg">{page.whatIs}</p>
           <StatBoxes stats={page.stats} className="mt-10" />
         </Reveal>
         <Reveal delay={0.1} className="relative pb-4 pr-4">

@@ -50,32 +50,39 @@ export const en = {
   },
   home: {
     landing: {
-      title: "Shaping Cambodia’s Future Through STEM Education",
+      title: "Advancing STEM Education in Cambodia",
       currentOpportunities: "Current Opportunities",
       getInvolved: "Get Involved",
       projects: "Projects",
       tabs: { story: "Our Story", mission: "Mission", values: "Values" },
-      storyTitleLine1: "The Story Behind",
-      storyTitleLine2: "STEMEOC",
+      storyTitleLine1: "Our",
+      storyTitleLine2: "Approach",
       projectsTitle: "Projects",
-      detail: "Detail",
+      detail: "Details",
       teamTitle: "Meet our team",
       teamBody: "The people who plan our festivals, competitions and school programs.",
       heroBody:
-        "STEM Education Organisation for Cambodia (STEMEOC) is a non-governmental organisation that aims to expand access to hands-on STEM learning through programmes, competitions, community initiatives, and partnerships for students across Cambodia.",
+        "STEM Education Organisation for Cambodia (STEMEOC) is a locally registered non-governmental organisation dedicated to expanding access to hands-on STEM learning for students across Cambodia through educational programmes, competitions, community initiatives and partnerships.",
       storyBody:
-        "At STEM Education Organisation for Cambodia (STEMEOC), we believe in empowering students to unlock their full potential through hands-on learning and real-world applications of STEM knowledge. Through our programs, we aim for students to gain exposure to emerging technologies, leadership opportunities, and a supportive community that encourages their growth.",
+        "At STEMEOC, we believe that students learn best when they can apply their knowledge to real-world challenges. Through our programmes and events, we provide students with opportunities to explore emerging technologies, develop leadership skills and become part of a supportive learning community.",
       nextTab: "Next tab",
-      prevPrograms: "Previous programs",
-      nextPrograms: "Next programs",
-      programsTitle: "Programs",
-      programsBody: "Festivals, competitions and school programs that bring hands-on STEM to students across Cambodia.",
-      exploreAllPrograms: "Explore all programs",
+      prevPrograms: "Previous programmes",
+      nextPrograms: "Next programmes",
+      programsTitle: "Programmes",
+      programsBody: "Festivals, competitions and school-based programmes that bring hands-on STEM learning to students across Cambodia.",
+      exploreAllPrograms: "Explore all programmes",
       opportunitiesTitle: "Current Opportunities",
-      opportunitiesBody: "Open registrations, calls for volunteers and other ways to take part right now.",
+      opportunitiesBody: "Explore our upcoming programmes, competitions and events, and discover opportunities to get involved with STEMEOC.",
+      opportunitiesEmpty: "No opportunities are open right now. Check back soon.",
       exploreOpportunities: "Explore more opportunities",
       opportunityTag: "Event",
       partnersTitle: "Our Partners and Sponsors",
+      directorTitle: "Message from our Executive Director",
+      directorMessage: [
+        "At STEMEOC, we are committed to making STEM education more accessible, engaging and relevant to students across Cambodia. We believe that every student, regardless of their background, should have the opportunity to explore their interests and develop the skills to realise their potential.",
+        "Through our programmes and events, we strive to create meaningful learning experiences that extend beyond the classroom. Our work is made possible through the dedication of our team and volunteers, as well as the continued support of our schools, partners and sponsors.",
+        "Looking ahead, we hope to continue expanding our reach, strengthening our partnerships and creating more opportunities for students to engage meaningfully with STEM education. We remain committed to contributing to the long-term development of STEM education in Cambodia.",
+      ],
     },
     hero: {
       titleLine1: "Shaping",
@@ -119,19 +126,19 @@ export const en = {
       items: [
         {
           title: "Empowerment",
-          body: "Equipping students with the confidence and skills to pursue STEM careers.",
+          body: "Equipping students with the confidence and skills to pursue opportunities in STEM.",
         },
         {
           title: "Innovation",
-          body: "Bringing hands-on, project-based learning into classrooms nationwide.",
+          body: "Encouraging creativity and problem-solving through hands-on, project-based learning.",
         },
         {
-          title: "Growth",
-          body: "Scaling proven programs into new provinces and underserved communities.",
+          title: "Inclusivity",
+          body: "Creating opportunities for students to engage in STEM education regardless of their background or geographical location.",
         },
         {
           title: "Community",
-          body: "Building a network of schools, volunteers, and partners around STEM.",
+          body: "Fostering collaboration among students, educators, volunteers and partners to advance STEM education.",
         },
       ],
     },
@@ -171,17 +178,37 @@ export const en = {
     metaTitle: "About Us",
     hero: {
       title: "About STEMEOC",
-      body: "STEMEOC is the STEM Education Organization for Cambodia. We bring hands-on science, technology, engineering and math to young Cambodians through competitions, creative challenges and volunteer-led events, so every student can discover what they are able to build.",
+      body: "STEM Education Organisation for Cambodia (STEMEOC) is a locally registered non-governmental organisation committed to advancing science, technology, engineering and mathematics (STEM) education in Cambodia. Through our programmes, competitions and community initiatives, we aim to broaden students’ exposure to STEM and encourage them to pursue further education and careers in these fields.",
     },
     story: {
       title: "Our Story",
-      body: "A locally registered NGO cultivating a dynamic and passionate STEM community in Cambodia, one festival, competition and classroom at a time.",
+      body: "STEMEOC began as a science fair at a single school, providing students with an opportunity to explore STEM beyond the classroom. As interest in STEM education grew, more schools became involved, and the initiative gradually attracted the support of educational and industry partners.",
+      more: [
+        "In 2016, STEMEOC was formally established as a locally registered non-governmental organisation to facilitate the growing Cambodia STEM Festival and broaden its reach across the country.",
+        "With the continued support of our partners and sponsors, STEMEOC has since expanded beyond the annual festival to organise STEM competitions, develop educational programmes and undertake community initiatives.",
+        "Today, we continue to work towards building a vibrant and inclusive STEM community in Cambodia, with a commitment to expanding educational opportunities for students across the country.",
+      ],
     },
     timeline: [
+      {
+        year: "2016",
+        title: "Annual Cambodia STEM Festival",
+        body: "Students of all ages, up to university, showcase their projects to the public.",
+      },
+      {
+        year: "2019",
+        title: "STEM Sisters",
+        body: "A mentoring programme that connects girls with women studying and working in STEM.",
+      },
       {
         year: "2024",
         title: "Cambodia Robotics Olympiad",
         body: "Students design and code robots for Robot Sumo, Robot Soccer and Robot Tug of War.",
+      },
+      {
+        year: "2024",
+        title: "ECO-STEM",
+        body: "Students take STEM into their communities through clean-ups, plastic awareness and green innovation.",
       },
       {
         year: "2025",
@@ -190,41 +217,41 @@ export const en = {
       },
       {
         year: "2026",
-        title: "Annual Cambodia STEM Festival",
-        body: "Students of all ages, up to university, showcase their projects to the public.",
+        title: "STEM Racing",
+        body: "In collaboration with WESTEAM, students design, build and race miniature cars.",
       },
     ],
     our: "Our",
     mission: {
       label: "Mission",
       title:
-        "To inspire and empower the Cambodian youth to pursue careers in STEM through engaging and inclusive education initiatives.",
-      body: "To make STEM learning accessible, exciting and meaningful for every young person in Cambodia, through hands-on programs and a strong community of volunteers and partners.",
+        "To inspire and empower young people across Cambodia to pursue careers in STEM through engaging and inclusive educational initiatives.",
+      body: "To inspire and empower young people across Cambodia to pursue careers in STEM through engaging and inclusive educational initiatives.",
     },
     vision: {
       label: "Vision",
-      body: "A Cambodia where every student has the curiosity, skills and confidence to solve problems and shape the country’s future.",
+      body: "A Cambodia where every student has the opportunity to develop the knowledge and skills needed to contribute to the country’s future through STEM.",
     },
     childPolicy: "Child Protection Policy",
     standFor: {
-      title: "What we stand for",
-      body: "Four ideas guide every festival, competition and workshop we run.",
+      title: "What We Stand For",
+      body: "Four core principles underpin our work and guide the development of our programmes, events and initiatives.",
       items: [
         {
-          title: "Curiosity and Discovery",
-          body: "We welcome questions, experiments and mistakes, because that is how discovery begins.",
+          title: "Curiosity",
+          body: "We encourage students to ask questions, explore new ideas and embrace experimentation as part of the learning process.",
         },
         {
-          title: "Learn and Challenge",
-          body: "Students build robots, take photos and test ideas, instead of only reading about them.",
+          title: "Learning through Challenges",
+          body: "We encourage students to put their knowledge into practice, take on new challenges and learn through experience.",
         },
         {
-          title: "Open to everyone",
-          body: "Girls and boys, city and countryside. Every learner deserves a place in STEM.",
+          title: "Open to Everyone",
+          body: "We believe that every student should have the opportunity to engage in STEM education, regardless of their gender, background or geographical location.",
         },
         {
-          title: "Community and service",
-          body: "Volunteers, mentors and partners give their time and skills so others can grow.",
+          title: "Community and Service",
+          body: "We value the contributions of volunteers, mentors and partners who share their time and expertise to support students and strengthen Cambodia’s STEM community.",
         },
       ],
     },
@@ -282,7 +309,7 @@ export const en = {
     hero: {
       badge: "FAQS",
       title: "Frequently Asked Questions",
-      body: "Here are the mostly asked question to our organization",
+      body: "",
     },
     title: "Frequently Asked Questions",
     sections: [
@@ -326,7 +353,7 @@ export const en = {
       },
       {
         id: "get-involve",
-        title: "Get Involve",
+        title: "Get Involved",
         items: [
           {
             q: "How can I become involved with STEM Education Organization for Cambodia as a volunteer or intern?",
@@ -415,7 +442,8 @@ export const en = {
     loadMore: "Load more",
     latest: "Latest",
     badge: "News",
-    whatsNew: "What’s new?",
+    whatsNew: "Latest News and Updates",
+    intro: "Stay up to date with STEMEOC’s latest initiatives, events, achievements and developments.",
     feature: "Feature",
     latestNews: "Latest News",
     previous: "Previous page",
@@ -484,7 +512,7 @@ export const en = {
     hero: {
       eyebrow: "Podcast",
       title: "STEM Talks",
-      body: "STEM Talks aims to spotlight STEM pathways, careers, and opportunities for young people in Cambodia.",
+      body: "STEM Talks is a podcast by STEMEOC that brings together professionals, educators and industry experts to share their experiences and insights across various STEM fields. Through engaging conversations, the podcast aims to broaden students’ understanding of STEM disciplines, introduce diverse career pathways and inspire greater interest in STEM education.",
     },
     archive: {
       eyebrow: "All episodes",
@@ -494,7 +522,7 @@ export const en = {
     episode: "Episode",
     episodes: "episodes",
     badge: "Media Library",
-    title: "STEM Talk | Podcast",
+    title: "STEM Talks | Podcast",
     moreEpisodes: "More Episodes",
     page: "Page",
     previous: "Previous page",
@@ -509,8 +537,8 @@ export const en = {
     metaTitle: "Projects",
     hero: {
       eyebrow: "Projects",
-      title: "Our Programs and Events Organised by STEMEOC",
-      body: "From national programmes and competitions to community-based initiatives, STEMEOC facilitates a range of programmes and events designed to bring hands-on STEM learning opportunities to students across Cambodia.",
+      title: "Our Programmes and Events",
+      body: "From national festivals and competitions to community-based initiatives, STEMEOC delivers a range of programmes and events designed to broaden students’ exposure to STEM and expand learning opportunities across Cambodia.",
     },
     listTitle: "Our programs",
     backToPrograms: "← Back to Programs",
@@ -519,6 +547,7 @@ export const en = {
     preRegister: "Pre-register",
     register: "Register",
     volunteer: "Volunteer",
+    seeMore: "See more",
     moreProjects: "More projects",
     aboutProgram: "About the program",
     events: "Events",
@@ -552,7 +581,7 @@ export const en = {
       eventOverview: "Event Overview",
       gallery: "Gallery",
       watch: "Watch",
-      highlight: "Event Highlight",
+      highlight: "Highlights",
       previousEvents: "Previous Events",
     },
     categories: {
@@ -574,16 +603,17 @@ export const en = {
     metaTitle: "Get Involved",
     hero: {
       badge: "Get Involved",
-      title: "Your Support matters",
-      body: "Join us in empowering the next generation of Cambodian innovators by helping them unlock their full potential",
+      title: "Your Support Matters",
+      body: "Join us in expanding access to STEM education and creating meaningful learning opportunities for students across Cambodia. Your support enables us to extend the reach of our programmes, engage underserved communities and make STEM education more accessible to students from all backgrounds.",
+      body2: "Together, we can contribute to the continued development of STEM education in Cambodia.",
     },
     whyWorkWithUs: {
-      title: "Why work with us?",
+      title: "Why Work with Us?",
       points: [
-        "Contribute to uplifting STEM education in Cambodia",
-        "Provide youths with networking opportunities",
-        "Enhance your company's goals and vision through STEM-related initiatives",
-        "Build community trust and strengthen your branding impact",
+        { title: "Advance STEM education in Cambodia", body: "Contribute to expanding access to quality STEM education across the country." },
+        { title: "Connect students with industry", body: "Create opportunities for networking, mentorship and career exploration." },
+        { title: "Align with your organisational goals", body: "Support STEM initiatives that complement your organisation’s vision and corporate social responsibility objectives." },
+        { title: "Strengthen your community engagement", body: "Build meaningful relationships with local communities while enhancing your organisation’s visibility and social impact." },
       ],
     },
     supportMatters: {
@@ -614,6 +644,8 @@ export const en = {
       },
     },
     partnersTitle: "Our Partners and Sponsors",
+    opportunitiesTitle: "Current Opportunities",
+    opportunitiesBody: "Explore our upcoming programmes, competitions and events, and discover opportunities to get involved with STEMEOC.",
   },
 } as const;
 

@@ -61,5 +61,5 @@ export const PARTNERS = [
   { name: "Ministry of Industry, Science, Technology & Innovation", logoUrl: "/uploads/partners/home/misti.webp" },
   { name: "Ministry of Environment", logoUrl: "/uploads/partners/home/moe.webp" },
   { name: "AEON Mall Mean Chey", logoUrl: "/uploads/partners/home/aeon-mall.webp" },
-  { name: "Cambodia STEM Compass", logoUrl: "/uploads/partners/home/stem-compass.webp" },
+  { name: "Ministry of Land Management, Urban Planning and Construction", logoUrl: "/uploads/partners/sponsors/mlupc.webp" },
 ];
