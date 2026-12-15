@@ -13,6 +13,7 @@ import { YouTubePlayer } from "@/components/YouTubePlayer";
 import { QuestionsBand } from "@/components/QuestionsBand";
 import { PartnerLogos } from "@/components/PartnerLogos";
 import { OpportunityExplorer } from "@/components/OpportunityExplorer";
+import { ContactSection } from "@/components/ContactSection";
 
 const STEPS = [
   { title: "Pick an application", body: "Select one program that suits you best", icon: ClipboardText },
@@ -38,7 +39,7 @@ const HELP_CARDS = [
   {
     key: "partnership",
     image: "/uploads/653712120_1348361477337514_1919288644011531013_n.jpg",
-    href: "/contact",
+    href: "#contact",
   },
   {
     key: "internship",
@@ -48,7 +49,7 @@ const HELP_CARDS = [
   {
     key: "sponsorship",
     image: "/uploads/events/cro-2024/02.jpg",
-    href: "/contact",
+    href: "#contact",
   },
 ] as const;
 
@@ -256,6 +257,8 @@ export default async function GetInvolvedPage() {
           <PartnerLogos partners={allSponsors(PARTNERS)} />
         </div>
       </section>
+
+      <ContactSection dict={dict} />
 
       {/* Section 6: HAVE QUESTIONS? Band */}
       <QuestionsBand

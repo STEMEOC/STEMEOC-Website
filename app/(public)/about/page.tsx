@@ -80,14 +80,30 @@ export default async function AboutPage() {
       {/* Our Story, on a white tab rising out of the hero */}
       <section className="relative">
         <div className="absolute bottom-full left-0 h-10 translate-y-px w-[85%] bg-white tab-slant-top [--slant:3rem] md:h-14 md:w-[55%] md:[--slant:5rem]" />
-        <div className="container-site py-12 md:py-16">
-          <Reveal className="max-w-4xl">
+        <div className="container-site grid gap-12 py-12 md:py-16 lg:grid-cols-[1.15fr_1fr] lg:items-center lg:gap-16">
+          <Reveal>
             <h2 className="font-display text-3xl font-bold md:text-5xl">{a.story.title}</h2>
             {[a.story.body, ...a.story.more].map((para) => (
               <p key={para.slice(0, 24)} className="mt-4 text-base leading-relaxed md:text-lg">{para}</p>
             ))}
           </Reveal>
 
+          {/* story photos */}
+          <Reveal delay={0.12} className="relative pb-16 pl-10 md:pb-20 md:pl-16">
+            <div className="relative aspect-[4/3] overflow-hidden rounded-[1.5rem] bg-placeholder">
+              <Image src="/uploads/events/festival-2026/02.jpg" alt={a.storyPhotoAlt} fill className="object-cover" sizes="(max-width: 1024px) 100vw, 620px" />
+            </div>
+            <div className="absolute bottom-0 left-0 aspect-[4/3] w-1/2 overflow-hidden rounded-[1.25rem] border-[6px] border-white bg-placeholder">
+              <Image src="/uploads/events/festival-2024/01.jpg" alt="" fill className="object-cover" sizes="320px" />
+            </div>
+            <div className="absolute bottom-4 right-4 bg-navy px-5 py-4 text-white md:bottom-6 md:right-6">
+              <p className="text-xs font-semibold uppercase tracking-wider text-white/70">{a.since}</p>
+              <p className="font-display text-4xl font-bold leading-none md:text-5xl">2016</p>
+            </div>
+          </Reveal>
+        </div>
+
+        <div className="container-site pb-4">
           <Timeline items={a.timeline} />
         </div>
       </section>

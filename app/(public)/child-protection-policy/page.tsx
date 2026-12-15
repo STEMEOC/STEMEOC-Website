@@ -51,7 +51,7 @@ export default async function ChildProtectionPolicyPage() {
         <div className="container-site py-14 md:py-20">
           <Reveal>
             <h1 className="max-w-3xl font-display text-4xl font-bold md:text-6xl">{dict.about.childPolicy}</h1>
-            <p className="mt-5 max-w-2xl text-base leading-relaxed text-white/80 md:text-lg">
+            <p className="mt-5 max-w-[800px] text-base leading-relaxed text-white/80 md:text-lg">
               STEMEOC has zero tolerance for abuse or exploitation of any kind. Every child has the right to be protected, and every adult shares the responsibility.
             </p>
             <a

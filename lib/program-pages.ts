@@ -517,13 +517,13 @@ export const PROGRAM_PAGES: Record<string, ProgramPage> = {
           "More than 200 students competed across five categories in front of over 900 visitors. Winners represented Cambodia at WRO 2024 in İzmir, Türkiye.",
         body: [
           "Under the theme \"Earth Allies\", CRO 2024 brought more than 200 students together to compete in RoboMission, Future Innovators, Future Engineers, Robot Sumo and Robot Soccer, watched by over 900 visitors. The event was supported by the Ministry of Education, Youth and Sport and the Ministry of Environment.",
-          "Alongside the competition, a Robotics Expo, the ECO Hero Academy and an Interactive Zone gave visitors hands-on activities and the chance to meet professionals and companies working in robotics.",
+          "Alongside the competition, a Robotics Expo, the ECO-STEM Academy and an Interactive Zone gave visitors hands-on activities and the chance to meet professionals and companies working in robotics.",
           "Two AUPP High School teams went on to represent Cambodia at the WRO 2024 International Final at Fuar İzmir, Türkiye, among 85 countries. Team Charlie Brown placed 21st of 48 countries in Future Innovators Senior, and Team Snoopy placed 28th of 50 in Future Engineers.",
         ],
         highlights: [
           "Theme: Earth Allies",
           "Five categories: RoboMission, Future Innovators, Future Engineers, Robot Sumo, Robot Soccer",
-          "Robotics Expo, ECO Hero Academy and Interactive Zone",
+          "Robotics Expo, ECO-STEM Academy and Interactive Zone",
           "WRO 2024 International Final: İzmir, Türkiye, 28–30 November 2024",
           "Team Charlie Brown: 21st of 48 in Future Innovators Senior",
           "Team Snoopy: 28th of 50 in Future Engineers",
@@ -645,7 +645,7 @@ export const PROGRAM_PAGES: Record<string, ProgramPage> = {
     stats: [
       { value: "13,270", label: "Visitors in 2026" },
       { value: "200+", label: "Student projects" },
-      { value: "10,000+", label: "Plastic items saved (2024)" },
+      { value: "1,000+", label: "Art projects" },
     ],
     sections: [
       {
@@ -937,7 +937,7 @@ export const PROGRAM_PAGES: Record<string, ProgramPage> = {
     whatIsTitle: "What is ICIA?",
     whatIs:
       "The International Creativity and Innovation Award (ICIA), initiated by Krya Global and Crebiz Factory, is more than a competition: it is a learning platform where students turn bold ideas into real solutions. STEMEOC brings ICIA to Cambodia in collaboration with the Ministry of Education, Youth and Sports, the Ministry of Tourism and the Ministry of Environment. Students compete in three categories: Inventor Wannabe, Innovation Challenge and Innovation Award.",
-    overviewImage: "/uploads/events/icia-2026/03.jpg",
+    overviewImage: "/uploads/events/icia-2026/project.jpg",
     stats: [
       { value: "27", label: "Countries" },
       { value: "33", label: "National selections" },
@@ -1114,9 +1114,9 @@ export const PROGRAM_PAGES: Record<string, ProgramPage> = {
     ],
     sections: [],
     photos: [
-      { src: "/uploads/events/cleanup-2024/01.jpg", alt: "Students carrying collection bags during Eco-Hero Clean-up Day 2024" },
-      { src: "/uploads/events/cleanup-2024/02.jpg", alt: "Volunteers collecting waste on Eco-Hero Clean-up Day 2024" },
-      { src: "/uploads/events/plastic-odyssey-2019/01.jpg", alt: "Eco Heroes students on the deck of the Plastic Odyssey ship" },
+      { src: "/uploads/events/cleanup-2024/01.jpg", alt: "Students carrying collection bags during Eco-STEM Clean-up Day 2024" },
+      { src: "/uploads/events/cleanup-2024/02.jpg", alt: "Volunteers collecting waste on Eco-STEM Clean-up Day 2024" },
+      { src: "/uploads/events/plastic-odyssey-2019/01.jpg", alt: "Eco-STEM  on the deck of the Plastic Odyssey ship" },
       { src: "/uploads/events/plastic-odyssey-2019/02.jpg", alt: "Students and guides with worksheets aboard Plastic Odyssey" },
       { src: "/uploads/events/plastic-odyssey-2019/03.jpg", alt: "Students exploring the Plastic Odyssey ship's lab and library" },
       { src: "/uploads/events/festival-2024/01.jpg", alt: "Green Innovation exhibition projects at Cambodia STEM Festival" },
@@ -1124,6 +1124,25 @@ export const PROGRAM_PAGES: Record<string, ProgramPage> = {
       { src: "/uploads/events/festival-2025/01.jpg", alt: "Eco-STEM student participants showcase" },
     ],
     events: [
+      {
+        slug: "khnong-phsar-hike-2026",
+        year: "2026",
+        date: "December 2026",
+        title: "Khnong Phsar Hike 2026",
+        venue: "Khnong Phsar, Kampong Speu",
+        summary:
+          "An ECO-STEM study hike up Khnong Phsar mountain in Kampong Speu, where students explored the grasslands, rock formations and forest views.",
+        body: [
+          "In December 2026, ECO-STEM students joined a study hike up Khnong Phsar mountain in Kampong Speu Province.",
+          "The hike took students across open grasslands and rocky ridges with wide views of the surrounding forest, giving them a first-hand look at the landscapes that environmental protection aims to keep.",
+        ],
+        hero: "/uploads/events/khnong-phsar-2026/hero.webp",
+        image: "/uploads/events/khnong-phsar-2026/01.webp",
+        photos: [
+          { src: "/uploads/events/khnong-phsar-2026/01.webp", alt: "ECO-STEM group photo with the banner below Khnong Phsar mountain" },
+          { src: "/uploads/events/khnong-phsar-2026/02.webp", alt: "Students resting on the rocks above the forest at Khnong Phsar" },
+        ],
+      },
       {
         slug: "wcs-keo-seima-2025",
         year: "2025",
@@ -1165,7 +1184,7 @@ export const PROGRAM_PAGES: Record<string, ProgramPage> = {
         slug: "cleanup-day-2024",
         year: "2024",
         date: "8 June 2024",
-        title: "Eco-Hero Clean-up Day 2024",
+        title: "Eco-STEM Clean-up Day 2024",
         venue: "Mean Commune, Ou Reang Ov District",
         summary:
           "As part of the national \"Clean Cambodia, Khmer Can Do It\" campaign, STEMEOC brought together students, volunteers, local authorities and the Ministry of Environment to clean public spaces.",
@@ -1175,9 +1194,9 @@ export const PROGRAM_PAGES: Record<string, ProgramPage> = {
         ],
         image: "/uploads/events/cleanup-2024/01.jpg",
         photos: [
-          { src: "/uploads/events/cleanup-2024/01.jpg", alt: "Students carrying collection bags during Eco-Hero Clean-up Day 2024" },
-          { src: "/uploads/events/cleanup-2024/02.jpg", alt: "Volunteers collecting waste along the road on Eco-Hero Clean-up Day 2024" },
-          { src: "/uploads/events/cleanup-2024/03.jpg", alt: "Opening speech with local authorities at Eco-Hero Clean-up Day 2024" },
+          { src: "/uploads/events/cleanup-2024/01.jpg", alt: "Students carrying collection bags during Eco-STEM Clean-up Day 2024" },
+          { src: "/uploads/events/cleanup-2024/02.jpg", alt: "Volunteers collecting waste along the road on Eco-STEM Clean-up Day 2024" },
+          { src: "/uploads/events/cleanup-2024/03.jpg", alt: "Opening speech with local authorities at Eco-STEM Clean-up Day 2024" },
           { src: "/uploads/events/cleanup-2024/04.jpg", alt: "Two volunteers picking up plastic waste in the greenery" },
         ],
       },
@@ -1202,19 +1221,19 @@ export const PROGRAM_PAGES: Record<string, ProgramPage> = {
         year: "2024",
         date: "September 2024",
         title: "Plastic Odyssey Educational Visit 2024",
-        summary: "Eco Heroes students boarded the Plastic Odyssey during its stopover in Phnom Penh to learn about plastic pollution and recycling.",
+        summary: "Eco-STEM students boarded the Plastic Odyssey during its stopover in Phnom Penh to learn about plastic pollution and recycling.",
         body: [
-          "In September 2024, students participating in STEMEOC’s Eco Heroes initiative had the opportunity to board the Plastic Odyssey during its stopover in Phnom Penh.",
+          "In September 2024, students participating in STEMEOC’s Eco-STEM  had the opportunity to board the Plastic Odyssey during its stopover in Phnom Penh.",
           "Plastic Odyssey is an international expedition launched in 2022 to combat plastic pollution and promote sustainable waste management solutions. Serving as a floating laboratory and recycling workshop, the vessel travels around the world to explore innovative recycling technologies and share practical solutions to reducing plastic waste.",
           "The educational visit provided students with an opportunity to deepen their understanding of plastic pollution and its environmental impact, while learning about recycling technologies and alternatives to single-use plastics.",
           "Through this experience, STEMEOC aimed to demonstrate the role of science and technology in addressing environmental challenges and encourage students to adopt more sustainable practices in their daily lives.",
         ],
         // From the "Eco Heroes Embark on an Eye-Opening Plastic Odyssey Exploration Tour" post on the old site.
         photos: [
-          { src: "/uploads/events/plastic-odyssey-2019/01.jpg", alt: "Eco Heroes students on the deck of the Plastic Odyssey ship" },
-          { src: "/uploads/events/plastic-odyssey-2019/02.jpg", alt: "Eco Heroes students and guides with their worksheets aboard the Plastic Odyssey" },
+          { src: "/uploads/events/plastic-odyssey-2019/01.jpg", alt: "Eco-STEM  on the deck of the Plastic Odyssey ship" },
+          { src: "/uploads/events/plastic-odyssey-2019/02.jpg", alt: "Eco-STEM  and guides with their worksheets aboard the Plastic Odyssey" },
           { src: "/uploads/events/plastic-odyssey-2019/03.jpg", alt: "Students exploring the Plastic Odyssey ship's lab and library" },
-          { src: "/uploads/events/plastic-odyssey-2019/04.jpg", alt: "Eco Heroes students listening to a talk aboard the Plastic Odyssey" },
+          { src: "/uploads/events/plastic-odyssey-2019/04.jpg", alt: "Eco-STEM  listening to a talk aboard the Plastic Odyssey" },
           { src: "/uploads/events/plastic-odyssey-2019/05.jpg", alt: "A Plastic Odyssey crew member showing students the ship's bridge" },
         ],
       },

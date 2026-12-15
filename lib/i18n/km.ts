@@ -56,7 +56,7 @@ export const km: Dictionary = {
       currentOpportunities: "ឱកាសបច្ចុប្បន្ន",
       getInvolved: "ចូលរួម",
       projects: "គម្រោង",
-      tabs: { story: "រឿងរ៉ាវរបស់យើង", mission: "បេសកកម្ម", values: "គុណតម្លៃ" },
+      tabs: { story: "វិធីសាស្ត្ររបស់យើង", mission: "បេសកកម្ម", values: "គុណតម្លៃ" },
       storyTitleLine1: "រឿងរ៉ាវនៅពីក្រោយ",
       storyTitleLine2: "STEMEOC",
       projectsTitle: "គម្រោង",
@@ -183,23 +183,9 @@ export const km: Dictionary = {
       body: "អង្គការក្រៅរដ្ឋាភិបាលដែលបានចុះបញ្ជីក្នុងស្រុក កំពុងកសាងសហគមន៍ STEM ដ៏រស់រវើកនៅកម្ពុជា តាមរយៈពិព័រណ៍ ការប្រកួត និងថ្នាក់រៀននីមួយៗ។",
       more: en.about.story.more,
     },
-    timeline: [
-      {
-        year: "2024",
-        title: "ការប្រកួតអូឡាំពិកមនុស្សយន្តកម្ពុជា",
-        body: "សិស្សរចនា និងសរសេរកូដមនុស្សយន្ត សម្រាប់ Robot Sumo, Robot Soccer និង Robot Tug of War។",
-      },
-      {
-        year: "2025",
-        title: "ពានរង្វាន់ ICIA",
-        body: "ពានរង្វាន់ច្នៃប្រឌិត និងនវានុវត្តន៍អន្តរជាតិ នាំសិស្សឱ្យឆ្ងាយជាងការប្រកួត។",
-      },
-      {
-        year: "2026",
-        title: "ពិព័រណ៍ STEM កម្ពុជាប្រចាំឆ្នាំ",
-        body: "សិស្សគ្រប់វ័យ រហូតដល់កម្រិតសាកលវិទ្យាល័យ បង្ហាញគម្រោងរបស់ពួកគេដល់សាធារណជន។",
-      },
-    ],
+    timeline: en.about.timeline,
+    storyPhotoAlt: en.about.storyPhotoAlt,
+    since: "ចាប់តាំងពី",
     our: "របស់យើង",
     mission: {
       label: "បេសកកម្ម",
@@ -368,6 +354,14 @@ export const km: Dictionary = {
     searching: "កំពុងស្វែងរក…",
     noSuggestions: "គ្មានលទ្ធផលរហ័សទេ។ ចុច Enter ដើម្បីស្វែងរកទាំងអស់។",
   },
+  mediaLibrary: {
+    metaTitle: "បណ្ណាល័យមេឌៀ",
+    title: "បណ្ណាល័យមេឌៀ",
+    intro: en.mediaLibrary.intro,
+    tabsLabel: "ផ្នែកបណ្ណាល័យមេឌៀ",
+    gamesTitle: "ល្បែង STEM",
+    gamesBody: en.mediaLibrary.gamesBody,
+  },
   podcast: {
     metaTitle: "ផតឃែស្ត",
     hero: {
@@ -456,7 +450,7 @@ export const km: Dictionary = {
   team: {
     backToTeam: "ត្រឡប់ទៅក្រុមការងារ",
     about: "អំពី",
-    aboutMe: "អំពីខ្ញុំ",
+    aboutMe: "អំពី",
     moreEyebrow: "ក្រុមការងាររបស់យើង",
     moreTitle: "ស្គាល់សមាជិកក្រុមផ្សេងទៀត។",
   },

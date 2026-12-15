@@ -11,7 +11,7 @@ type Item = { id: string; title: string };
  * scrolling, the row in the middle of the screen is marked as current and
  * the underline slides to its number. Hovering shows the program name.
  */
-export function ProgramJumpNav({ items, label }: { items: Item[]; label: string }) {
+export function ProgramJumpNav({ items, label, named = false }: { items: Item[]; label: string; named?: boolean }) {
   const [active, setActive] = useState<string | null>(null);
 
   useEffect(() => {
@@ -56,8 +56,14 @@ export function ProgramJumpNav({ items, label }: { items: Item[]; label: string 
               current ? "font-bold text-navy" : "font-normal text-navy/60"
             }`}
           >
-            <span className="sr-only">{item.title}, </span>
-            {String(i + 1).padStart(2, "0")}
+            {named ? (
+              item.title
+            ) : (
+              <>
+                <span className="sr-only">{item.title}, </span>
+                {String(i + 1).padStart(2, "0")}
+              </>
+            )}
             {current && (
               <motion.span
                 layoutId="program-jump-indicator"
@@ -69,14 +75,14 @@ export function ProgramJumpNav({ items, label }: { items: Item[]; label: string 
               />
             )}
             {/* Program name on hover */}
-            <span
+            {!named && <span
               aria-hidden
               className={`pointer-events-none absolute top-full z-20 mt-3 hidden translate-y-1 ${
                 i === items.length - 1 ? "right-0" : "left-1/2 -translate-x-1/2"
               } whitespace-nowrap rounded-full bg-navy px-3 py-1.5 font-body text-xs font-bold uppercase tracking-wide text-white opacity-0 shadow-lg transition-[opacity,translate] duration-300 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover/jump:translate-y-0 group-hover/jump:opacity-100 lg:block`}
             >
               {item.title}
-            </span>
+            </span>}
           </a>
         );
       })}

@@ -54,7 +54,7 @@ export default async function HomePage() {
             <h1 className="max-w-3xl font-display text-3xl font-bold uppercase leading-tight md:text-5xl xl:text-6xl">
               {t.title}
             </h1>
-            <p className="mt-5 max-w-2xl text-base font-medium leading-relaxed md:text-lg md:text-justify">{t.heroBody}</p>
+            <p className="mt-5 max-w-[650px] text-base font-medium leading-relaxed md:text-lg md:text-justify">{t.heroBody}</p>
             <Magnetic className="mt-8" strength={0.25}>
               <Link
                 href="/get-involved"
@@ -88,8 +88,9 @@ export default async function HomePage() {
                 <section className="flex min-h-[min(48vw,52rem)] flex-col items-center justify-center bg-navy px-(--gutter) py-20 text-center text-white [--gutter:clamp(1.25rem,13vw_-_3.1rem,12.5rem)]">
                   <Reveal className="max-w-4xl">
                     <h2 className="font-display text-3xl font-bold md:text-5xl">
-                      {t.storyTitleLine1}{" "}
-                      <span className="inline-block bg-blue px-2">{t.storyTitleLine2}</span>
+                      <span className="inline-block bg-blue px-2">
+                        {t.storyTitleLine1} {t.storyTitleLine2}
+                      </span>
                     </h2>
                     <p className="mt-8 text-base leading-relaxed md:text-2xl">{t.storyBody}</p>
                   </Reveal>

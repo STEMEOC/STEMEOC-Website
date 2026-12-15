@@ -43,7 +43,7 @@ export default async function ApplyFormPage({ params }: PageProps<"/apply/[slug]
                   <Link href="/get-involved#opportunities" className="rounded-full bg-navy px-6 py-3 text-sm font-bold text-white hover:bg-blue-deep">
                     See open applications
                   </Link>
-                  <Link href="/contact" className="rounded-full px-6 py-3 text-sm font-bold text-navy ring-1 ring-navy/15 hover:ring-navy/40">
+                  <Link href="/get-involved#contact" className="rounded-full px-6 py-3 text-sm font-bold text-navy ring-1 ring-navy/15 hover:ring-navy/40">
                     Contact us
                   </Link>
                 </div>

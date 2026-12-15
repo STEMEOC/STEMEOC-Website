@@ -3,6 +3,7 @@
 import { motion, type Variants } from "motion/react";
 
 const COLORS = ["bg-green", "bg-orange", "bg-red", "bg-blue"];
+const TEXT_COLORS = ["text-green", "text-orange", "text-red", "text-[#5aa9e6]"];
 const EASE = [0.22, 1, 0.36, 1] as const;
 const STEP = 0.35;
 
@@ -33,26 +34,28 @@ export function Timeline({ items }: { items: readonly { year: string; title: str
     <motion.ol
       initial="hidden"
       whileInView="shown"
-      viewport={{ once: true, amount: 0.4 }}
-      className="relative mt-14 grid gap-10 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8 2xl:grid-cols-6"
+      viewport={{ once: true, amount: 0.3 }}
+      className="relative grid gap-10 rounded-[1.5rem] bg-navy px-6 py-10 text-white sm:grid-cols-2 md:px-10 md:py-14 lg:grid-cols-5 lg:gap-8"
     >
       <motion.span
         aria-hidden
         variants={line}
-        className="absolute left-0 right-0 top-5 hidden h-0.5 origin-left bg-navy 2xl:block"
+        className="absolute left-10 right-10 top-[8.2rem] hidden h-px origin-left bg-white/30 lg:block"
       />
       {items.map((item, i) => (
         <li key={item.year + item.title} className="relative">
+          <motion.p custom={i} variants={text} className={`font-display text-5xl font-bold leading-none md:text-6xl ${TEXT_COLORS[i % 4]}`}>
+            {item.year}
+          </motion.p>
           <motion.span
+            aria-hidden
             custom={i}
             variants={pill}
-            className={`inline-flex h-10 items-center rounded-full px-6 font-body text-base font-bold text-white ${COLORS[i % 4]}`}
-          >
-            {item.year}
-          </motion.span>
+            className={`mt-5 hidden size-3.5 rounded-full ring-4 ring-navy lg:block ${COLORS[i % 4]}`}
+          />
           <motion.div custom={i} variants={text}>
-            <h3 className="mt-8 font-body text-xl font-bold">{item.title}</h3>
-            <p className="mt-2 text-sm leading-relaxed md:text-base">{item.body}</p>
+            <h3 className="mt-5 font-body text-lg font-bold leading-snug md:text-xl">{item.title}</h3>
+            <p className="mt-2 text-sm leading-relaxed text-white/75 md:text-base">{item.body}</p>
           </motion.div>
         </li>
       ))}

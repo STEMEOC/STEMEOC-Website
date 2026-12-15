@@ -17,7 +17,7 @@ const PodcastEpisodeSchema = z.object({
 
 async function revalidatePodcast() {
   await invalidateTag("podcast");
-  revalidatePath("/podcast");
+  revalidatePath("/media-library");
   revalidatePath("/admin/podcast");
 }
 

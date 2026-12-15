@@ -135,7 +135,7 @@ export function NewsExplorer({
         <span className="inline-block rounded-full bg-blue px-4 py-1 text-xs font-bold uppercase text-white md:text-sm">
           {dict.badge}
         </span>
-        <h1 className="mt-4 font-display text-3xl font-bold md:text-5xl">{dict.whatsNew}</h1>
+        <h2 className="mt-4 font-display text-3xl font-bold md:text-5xl">{dict.whatsNew}</h2>
         <p className="mx-auto mt-4 max-w-2xl text-base text-navy/70 md:text-lg">{dict.intro}</p>
       </div>
 

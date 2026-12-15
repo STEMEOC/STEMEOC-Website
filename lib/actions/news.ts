@@ -26,7 +26,7 @@ const NewsSchema = z.object({
 
 async function revalidateNews() {
   await invalidateTag("news");
-  revalidatePath("/news");
+  revalidatePath("/media-library");
   revalidatePath("/");
   revalidatePath("/admin/news");
 }

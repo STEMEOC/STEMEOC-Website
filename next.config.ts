@@ -25,6 +25,19 @@ const nextConfig: NextConfig = {
     // place, so cache them for 30 days instead of the 4-hour default.
     minimumCacheTTL: 60 * 60 * 24 * 30,
   },
+  async redirects() {
+    // merged ICIA 2026 posts
+    const icia = "/news/icia-global-round-2026-has-officially-begun-here-in-cambodia";
+    return [
+      // News + Podcast now live on one Media Library page
+      { source: "/news", destination: "/media-library", permanent: true },
+      { source: "/podcast", destination: "/media-library#podcast", permanent: true },
+      // contact form moved to the bottom of Get Involved
+      { source: "/contact", destination: "/get-involved#contact", permanent: true },
+      { source: "/news/day-2-of-icia-global-round-2026-cambodia", destination: icia, permanent: true },
+      { source: "/news/day-2-of-icia-global-round-2026-in-cambodia-cultural-night-party", destination: icia, permanent: true },
+    ];
+  },
   async headers() {
     return [
       { source: "/uploads/:path*", headers: [{ key: "Cache-Control", value: STATIC_ASSET_CACHE }] },

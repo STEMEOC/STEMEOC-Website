@@ -24,7 +24,7 @@ const STATS_DATA = [
 const ECO_PROJECTS = [
   {
     id: "eco-hero-cleanup",
-    title: "Eco-Hero Clean-up Day 2024",
+    title: "Eco-STEM Clean-up Day 2024",
     description:
       "Students, volunteers, local authorities and the Ministry of Environment cleaned public spaces as part of the national \"Clean Cambodia, Khmer Can Do It\" campaign.",
     image: "/uploads/events/cleanup-2024/01.jpg",
@@ -32,17 +32,25 @@ const ECO_PROJECTS = [
   },
   {
     id: "wcs",
-    title: "Wildlife Conservation Society (WCS)",
+    title: "Wildlife Conservation Society (WCS) 2025",
     description:
       "Educational wildlife exploration trip to Keo Seima Wildlife Sanctuary in Mondulkiri, studying biodiversity protection and forest conservation.",
     image: "/uploads/6057366070777463922.jpg",
     href: "/projects/eco-stem/wcs-keo-seima-2025",
   },
   {
+    id: "khnong-phsar-hike-2026",
+    title: "Khnong Phsar Hike 2026",
+    description:
+      "A study hike up Khnong Phsar mountain in Kampong Speu, exploring grasslands, rock formations and forest views.",
+    image: "/uploads/events/khnong-phsar-2026/01.webp",
+    href: "/projects/eco-stem/khnong-phsar-hike-2026",
+  },
+  {
     id: "plastic-odyssey-2019",
     title: "Plastic Odyssey Educational Visit 2024",
     description:
-      "Eco Heroes students boarded the Plastic Odyssey during its stopover in Phnom Penh to learn about plastic pollution and recycling technologies.",
+      "Eco-STEM        boarded the Plastic Odyssey during its stopover in Phnom Penh to learn about plastic pollution and recycling technologies.",
     image: "/uploads/events/plastic-odyssey-2019/01.jpg",
     href: "/projects/eco-stem/plastic-odyssey-2019",
   },
@@ -83,7 +91,7 @@ export function EcoLanding({
   const [activeTab, setActiveTab] = useState<"overview" | "gallery">("overview");
 
   const photos = page.photos && page.photos.length > 0 ? page.photos : [
-    { src: "/uploads/events/plastic-odyssey-2019/01.jpg", alt: "Eco Heroes students on the deck of the Plastic Odyssey ship" },
+    { src: "/uploads/events/plastic-odyssey-2019/01.jpg", alt: "Eco-STEM  on the deck of the Plastic Odyssey ship" },
     { src: "/uploads/events/plastic-odyssey-2019/02.jpg", alt: "Students and guides with worksheets aboard Plastic Odyssey" },
     { src: "/uploads/events/plastic-odyssey-2019/03.jpg", alt: "Students exploring the Plastic Odyssey ship's lab and library" },
     { src: "/uploads/events/festival-2024/01.jpg", alt: "Green Innovation exhibition projects at Cambodia STEM Festival" },
@@ -105,7 +113,7 @@ export function EcoLanding({
                 </h1>
                 <p className="mt-5 max-w-xl text-sm leading-relaxed text-navy/75 sm:text-base md:text-lg">
                   {page.summary ||
-                    "The Eco Hero initiative, led by STEMEOC, is a program designed to inspire and educate young students about environmental sustainability through science and technology. Empowering participants to become champions of ecological stewardship."}
+                    "The Eco-STEM initiative, led by STEMEOC, is a program designed to inspire and educate young students about environmental sustainability through science and technology. Empowering participants to become champions of ecological stewardship."}
                 </p>
 
                 {/* Hero Buttons */}
@@ -133,9 +141,9 @@ export function EcoLanding({
             </div>
 
             {/* Right Column: Prominent Eco-STEM Brand Logo */}
-            <div className="flex items-center justify-center lg:col-span-5 lg:justify-end">
-              <Reveal delay={0.15}>
-                <div className="relative flex max-w-sm items-center justify-center p-4 drop-shadow-sm sm:max-w-md lg:max-w-lg">
+            <div className="flex items-center justify-center lg:col-span-5">
+              <Reveal delay={0.15} className="w-full max-w-xs sm:max-w-sm lg:max-w-md">
+                <div className="relative flex items-center justify-center p-4 drop-shadow-sm">
                   <Image
                     src="/brand/eco-stem-logo.png"
                     alt="Eco STEM Cambodia Logo"
@@ -155,7 +163,7 @@ export function EcoLanding({
       </section>
 
       {/* 2. Interactive Navigation Pills (Event Overview / Gallery) */}
-      <section className="container-site -mt-3 pb-8 pt-2">
+      <section className="container-site pb-8 pt-4">
         <div className="flex items-center gap-3">
           <button
             type="button"
@@ -263,7 +271,7 @@ export function EcoLanding({
                 </div>
               </Reveal>
 
-              <div className="mt-10 grid grid-cols-1 gap-6 sm:mt-14 md:grid-cols-3 md:gap-7 lg:gap-8">
+              <div className="mt-10 grid grid-cols-1 gap-6 sm:mt-14 md:grid-cols-2 md:gap-7 lg:gap-8 xl:grid-cols-4">
                 {ECO_PROJECTS.map((proj, idx) => (
                   <Reveal key={proj.id} delay={idx * 0.08}>
                     <div className="group flex h-full flex-col justify-between overflow-hidden rounded-[1.75rem] border border-navy/10 bg-white shadow-xs transition-all duration-300 hover:-translate-y-1 hover:border-navy/20 hover:shadow-lg">

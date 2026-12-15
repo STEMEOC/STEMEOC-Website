@@ -52,6 +52,13 @@
   }
 }
 
+/* no lone word on a paragraph's last line */
+@layer base {
+  p, li, dd, blockquote, figcaption {
+    text-wrap: pretty;
+  }
+}
+
 body {
   background: #ffffff;
   color: var(--color-navy);

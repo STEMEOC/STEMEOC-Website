@@ -32,8 +32,7 @@ export async function Header() {
             links={[
               { href: "/about", label: dict.header.nav.aboutUs },
               { href: "/projects", label: dict.header.nav.whatWeDo },
-              { href: "/news", label: dict.header.nav.news },
-              { href: "/podcast", label: dict.header.nav.mediaLibrary },
+              { href: "/media-library", label: dict.header.nav.mediaLibrary },
               { href: "/get-involved", label: dict.header.nav.getInvolved },
             ]}
             labels={{

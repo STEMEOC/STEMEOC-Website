@@ -54,7 +54,7 @@ export const en = {
       currentOpportunities: "Current Opportunities",
       getInvolved: "Get Involved",
       projects: "Projects",
-      tabs: { story: "Our Story", mission: "Mission", values: "Values" },
+      tabs: { story: "Our Approach", mission: "Mission", values: "Values" },
       storyTitleLine1: "Our",
       storyTitleLine2: "Approach",
       projectsTitle: "Projects",
@@ -193,34 +193,31 @@ export const en = {
       {
         year: "2016",
         title: "Annual Cambodia STEM Festival",
-        body: "Students of all ages, up to university, showcase their projects to the public.",
+        body: "Cambodia’s largest exhibition of student STEM projects, from primary school to university level.",
       },
       {
-        year: "2019",
-        title: "STEM Sisters",
-        body: "A mentoring programme that connects girls with women studying and working in STEM.",
-      },
-      {
-        year: "2024",
+        year: "2023",
         title: "Cambodia Robotics Olympiad",
-        body: "Students design and code robots for Robot Sumo, Robot Soccer and Robot Tug of War.",
+        body: "Students code and design robots to compete in a series of challenges.",
       },
       {
         year: "2024",
-        title: "ECO-STEM",
-        body: "Students take STEM into their communities through clean-ups, plastic awareness and green innovation.",
+        title: "Eco-STEM",
+        body: "Community-based activities relating to environmental stewardship and awareness.",
       },
       {
         year: "2025",
-        title: "ICIA Award",
-        body: "The International Creativity and Innovation Award takes students beyond the competition.",
+        title: "International Creativity and Innovation Award",
+        body: "A global platform for students to showcase creativity and innovation in addressing real-world challenges.",
       },
       {
         year: "2026",
-        title: "STEM Racing",
-        body: "In collaboration with WESTEAM, students design, build and race miniature cars.",
+        title: "STEM Racing Competition",
+        body: "Co-hosted with WESTEAM, students design, build and race miniature cars for a chance to compete internationally.",
       },
     ],
+    storyPhotoAlt: "Students at the Cambodia STEM Festival",
+    since: "Since",
     our: "Our",
     mission: {
       label: "Mission",
@@ -507,6 +504,14 @@ export const en = {
     searching: "Searching…",
     noSuggestions: "No quick matches. Press Enter to search everything.",
   },
+  mediaLibrary: {
+    metaTitle: "Media Library",
+    title: "Media Library",
+    intro: "News, podcast episodes and STEM games from STEMEOC, all in one place.",
+    tabsLabel: "Media Library sections",
+    gamesTitle: "STEM Games",
+    gamesBody: "Fun STEM games for students are coming soon. Check back later!",
+  },
   podcast: {
     metaTitle: "Podcast",
     hero: {
@@ -595,7 +600,7 @@ export const en = {
   team: {
     backToTeam: "Back to the team",
     about: "About",
-    aboutMe: "About me",
+    aboutMe: "About",
     moreEyebrow: "Our team",
     moreTitle: "Meet more of the team.",
   },
