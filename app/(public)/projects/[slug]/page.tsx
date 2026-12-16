@@ -63,14 +63,15 @@ export default async function ProgramPage({ params }: PageProps<"/projects/[slug
   const summary = page?.summary ?? summarize(program.description);
   const whatIs = page ? [page.whatIs] : paragraphs(program.description);
   const overviewImage = page?.overviewImage ?? program.coverImageUrl;
+  const wide = page?.overviewWide ?? false;
   const photos = page?.photos ?? [];
   const others = programs.filter((p) => p.id !== program.id);
 
   const overview = (
-    <section className="container-site grid items-center gap-10 py-16 lg:grid-cols-[0.6fr_1.4fr] lg:gap-16 lg:py-24">
-      <Reveal className="relative aspect-[4/5] overflow-hidden rounded-[1.875rem] bg-placeholder">
+    <section className={`container-site grid items-center gap-10 py-16 lg:gap-16 lg:py-24 ${wide ? "lg:grid-cols-2" : "lg:grid-cols-[0.6fr_1.4fr]"}`}>
+      <Reveal className={`relative overflow-hidden rounded-[1.875rem] bg-placeholder ${wide ? "aspect-[3/2]" : "aspect-[4/5]"}`}>
         {overviewImage && (
-          <Image src={overviewImage} alt="" fill sizes="(max-width: 1024px) 100vw, 560px" className="object-cover" />
+          <Image src={overviewImage} alt="" fill sizes={wide ? "(max-width: 1024px) 100vw, 50vw" : "(max-width: 1024px) 100vw, 560px"} className="object-cover" />
         )}
       </Reveal>
       <Reveal delay={0.1}>

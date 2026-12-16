@@ -103,6 +103,8 @@ export type ProgramPage = {
   whatIsTitle: string;
   whatIs: string;
   overviewImage: string;
+  /** Landscape overview photo (3:2) instead of portrait. */
+  overviewWide?: boolean;
   /** YouTube ID; shown in place of the overview image. */
   video?: string;
   /** Color of the eyebrow, active tab and image backs. Defaults to blue. */
@@ -938,6 +940,7 @@ export const PROGRAM_PAGES: Record<string, ProgramPage> = {
     whatIs:
       "The International Creativity and Innovation Award (ICIA), initiated by Krya Global and Crebiz Factory, is more than a competition: it is a learning platform where students turn bold ideas into real solutions. STEMEOC brings ICIA to Cambodia in collaboration with the Ministry of Education, Youth and Sports, the Ministry of Tourism and the Ministry of Environment. Students compete in three categories: Inventor Wannabe, Innovation Challenge and Innovation Award.",
     overviewImage: "/uploads/events/icia-2026/group.jpg",
+    overviewWide: true,
     stats: [
       { value: "27", label: "Countries" },
       { value: "33", label: "National selections" },
