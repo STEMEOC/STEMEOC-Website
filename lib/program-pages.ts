@@ -1144,6 +1144,12 @@ export const PROGRAM_PAGES: Record<string, ProgramPage> = {
         photos: [
           { src: "/uploads/events/khnong-phsar-2026/01.webp", alt: "ECO-STEM group photo with the banner below Khnong Phsar mountain" },
           { src: "/uploads/events/khnong-phsar-2026/02.webp", alt: "Students resting on the rocks above the forest at Khnong Phsar" },
+          { src: "/uploads/events/khnong-phsar-2026/03.webp", alt: "ECO-STEM students waving from the bus on the way to Khnong Phsar" },
+          { src: "/uploads/events/khnong-phsar-2026/04.webp", alt: "Hikers on the dirt road with the Khnong Phsar mountains behind them" },
+          { src: "/uploads/events/khnong-phsar-2026/05.webp", alt: "Students posing at the trailhead shelter before the climb" },
+          { src: "/uploads/events/khnong-phsar-2026/06.webp", alt: "A line of hikers walking through tall grass beside the forest" },
+          { src: "/uploads/events/khnong-phsar-2026/07.webp", alt: "Students taking a break on the trail with a local dog" },
+          { src: "/uploads/events/khnong-phsar-2026/08.webp", alt: "Two students watching the sunset over the mountains from Khnong Phsar" },
         ],
       },
       {
