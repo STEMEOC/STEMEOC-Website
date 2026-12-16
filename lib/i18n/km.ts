@@ -361,6 +361,7 @@ export const km: Dictionary = {
     tabsLabel: "ផ្នែកបណ្ណាល័យមេឌៀ",
     gamesTitle: "ល្បែង STEM",
     gamesBody: en.mediaLibrary.gamesBody,
+    gamesCta: en.mediaLibrary.gamesCta,
   },
   podcast: {
     metaTitle: "ផតឃែស្ត",

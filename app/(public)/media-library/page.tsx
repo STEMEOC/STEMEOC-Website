@@ -16,6 +16,7 @@ export async function generateMetadata(): Promise<Metadata> {
   return { title: dict.mediaLibrary.metaTitle };
 }
 
+const GAMES_URL = "https://game.stemcambodia.ngo/homepage";
 const pad = (n: number) => String(n).padStart(2, "0");
 
 // News, then Podcast, then Games
@@ -116,9 +117,33 @@ export default async function MediaLibraryPage() {
         <Reveal className="text-center">
           <h2 className="font-display text-3xl font-bold md:text-5xl">{m.gamesTitle}</h2>
         </Reveal>
-        <Reveal delay={0.1} className="mx-auto mt-10 flex max-w-2xl flex-col items-center rounded-3xl border border-navy/15 px-6 py-12 text-center md:px-12">
-          <GameController size={56} weight="duotone" className="text-orange" />
-          <p className="mt-4 text-base text-navy/70 md:text-lg">{m.gamesBody}</p>
+        <Reveal delay={0.1} className="mx-auto mt-10 max-w-4xl">
+          <a
+            href={GAMES_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="group block overflow-hidden rounded-3xl border border-navy/15 transition hover:border-navy/40"
+          >
+            <div className="relative aspect-video overflow-hidden bg-navy/5">
+              {/* preview */}
+              <iframe
+                src={GAMES_URL}
+                title={m.gamesTitle}
+                loading="lazy"
+                tabIndex={-1}
+                aria-hidden
+                sandbox="allow-scripts allow-same-origin"
+                className="pointer-events-none absolute left-0 top-0 h-[200%] w-[200%] origin-top-left scale-50 border-0"
+              />
+            </div>
+            <div className="flex flex-col items-center justify-between gap-4 px-6 py-6 text-center md:flex-row md:px-8 md:text-left">
+              <p className="text-base text-navy/70 md:text-lg">{m.gamesBody}</p>
+              <span className="inline-flex h-10 shrink-0 items-center gap-2 rounded-full bg-navy px-6 text-sm font-bold uppercase text-white transition group-hover:bg-blue">
+                <GameController size={20} weight="fill" />
+                {m.gamesCta}
+              </span>
+            </div>
+          </a>
         </Reveal>
       </section>
 

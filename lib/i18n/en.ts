@@ -510,7 +510,8 @@ export const en = {
     intro: "News, podcast episodes and STEM games from STEMEOC, all in one place.",
     tabsLabel: "Media Library sections",
     gamesTitle: "STEM Games",
-    gamesBody: "Fun STEM games for students are coming soon. Check back later!",
+    gamesBody: "Fun STEM games made for students. Learn while you play!",
+    gamesCta: "Play now",
   },
   podcast: {
     metaTitle: "Podcast",
