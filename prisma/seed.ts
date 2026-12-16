@@ -157,6 +157,27 @@ async function main() {
         description:
           "In the seventh episode of STEM Talks, host Vatey sits down with Andrew Roberts, STEM Coordinator at the Cambodian Children's Fund (CCF). Andrew shares how he first came to Cambodia in 2016 and how he became involved in building CCF's STEM programme. Together, they discuss CCF and its flagship school, Neeson Cripps Academy (NCA), recently recognized as the World's Best STEM School at the 2026 Global Schools Prize, and how students and supporters can get involved with CCF.",
       },
+      {
+        title: "Ponhneath Nguon",
+        videoId: "eV9Cm_wWEEk",
+        order: 8,
+        description:
+          "In the eighth episode of STEM Talks, host Vatey sits down with Ponhneath Nguon, a credit risk management professional whose journey began in chemical engineering at McGill University before she made the leap into finance. Ponhneath shares what inspired her career transition and how her engineering background continues to shape the way she thinks and approaches problems. They also discuss her passion for education, her advocacy for financial literacy, and her vision for helping develop Cambodia's next generation of human resources.",
+      },
+      {
+        title: "Sovathiro Mao",
+        videoId: "ZIytH6SMdUE",
+        order: 9,
+        description:
+          "In the ninth episode of STEM Talks, host Vatey sits down with Sovathiro Mao, a public health researcher working in the field of health financing and universal health coverage (UHC). They explore the world of public health beyond hospitals, looking at how research, economics, statistics, and data help shape better health policies. Sovathiro also discusses his academic and professional journey, his research on social health protection, and why students from diverse academic backgrounds can contribute to this field.",
+      },
+      {
+        title: "Amie Lim",
+        videoId: "mtxQZ3ePA8s",
+        order: 10,
+        description:
+          "In the tenth episode of STEM Talks, we are joined by Amie Lim, a cybersecurity professional with a master's degree in Security and Resilience: Science and Technology from Imperial College London. Amie explores the human side of cybersecurity, from how deceptive messages exploit human behaviour to how publicly shared information can put us at risk. The conversation also covers her academic and professional journey, the growing opportunities in cybersecurity, and how to protect your digital footprint.",
+      },
     ],
   });
 
